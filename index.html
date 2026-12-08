@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Cashback-Radar</title>
+<meta name="claude:search" content="Eine Übersichtsseite für Cashback-Aktionen, Geld-zurück- und Gratis-testen-Angebote, Bankprämien, Zinsaktionen und Freunde-werben-Prämien. Man wählt Kategorien auf einem Liniennetzplan, sucht, sortiert nach Betrag oder Enddatum und merkt sich Angebote. Gestaltet wie ein U-Bahn-Plan mit farbigen Stationen auf Weiß, ähnlich einer Deal- oder Spar-Plattform.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: nützlich und nüchtern, wie ein guter Fahrplan – Geld sparen ohne Werbegeschrei
+   IDEA: Liniennetzplan – jede Kategorie ist eine Station, die Linie führt durch alle Sparwege
+   PICTURE: dicke Linie mit 45°-Knicken, farbige Stationen mit Anzahl der Aktionen = Kategoriefilter
+   COLOUR and TYPE: Weiß/Schwarz, Linienfarben je Kategorie; Figtree 800 für Titel, Figtree für Text
+   LAYOUT: Kopf mit Stand, Netzplan, Steuerleiste, Kartenraster, Fuß mit Quellen */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#0b0d10,#f2f4f7);--mute:light-dark(#59626d,#9aa4b0);--line:light-dark(#e4e7eb,#252b34);--card:light-dark(#fff,#151a21);--soft:light-dark(#f3f5f7,#161b22);--ok:#00a05a;--warn:#e69a00}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3.5vw,48px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+a{color:inherit}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #0a5cff;outline-offset:2px;border-radius:6px}
+h1,h2,h3{text-wrap:balance;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{padding-bottom:8px}.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.01em}
+.stat{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}.stat i{width:10px;height:10px;border-radius:50%;background:var(--mute);flex:none}
+.stat i.ok{background:var(--ok)}.stat i.old{background:var(--warn)}
+h1{font-size:clamp(30px,4.6vw,50px);line-height:1.05;font-weight:800;letter-spacing:-.02em;margin-top:clamp(18px,3vw,34px);max-width:24ch}
+.lead{font-size:17px;color:var(--mute);max-width:62ch;margin:12px 0 0}
+.old-note{display:none;margin-top:12px;padding:10px 14px;border-radius:10px;background:color-mix(in srgb,var(--warn) 16%,transparent);font-size:15px}
+.net{margin-top:clamp(16px,2.5vw,28px);position:relative}.netsc{overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.net svg{display:block}.st{cursor:pointer}.st text{font-family:inherit}.st:focus{outline:none}.st:focus-visible .ring{stroke:#0a5cff}
+.dim .st:not(.on) .fg{opacity:.42}.dim .st:not(.on):hover .fg{opacity:.8}
+</style>
+<header class="band top"><div class="wrap">
+  <div class="bar">
+    <div class="brand"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="currentColor" stroke-width="4"/><rect x="2" y="12.5" width="26" height="5" fill="currentColor"/></svg>Cashback-Radar</div>
+    <div class="stat" id="stat"><i></i><span>Lade Aktionen …</span></div>
+  </div>
+  <h1>Geld zurück, Prämien und Gratis-Tests auf einer Linie</h1>
+  <p class="lead">Bankprämien, Zinsaktionen, Freunde-werben, Supermarkt-Cashback und Freebies – automatisch gesammelt und nach Kategorie sortiert. Tippe auf eine Station.</p>
+  <div class="old-note" id="oldnote">Diese Daten sind älter als einen Tag – die automatische Aktualisierung hat zuletzt nicht geklappt.</div>
+  <div class="net" id="net"><div class="netsc" id="netsc"></div></div>
+</div></header>
+
+<style>
+.ctl{padding-top:8px;padding-bottom:8px;border-top:1px solid var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.search{flex:1 1 260px;position:relative}.search input{width:100%;height:46px;padding:0 14px 0 42px;border-radius:12px;border:1.5px solid var(--line);background:var(--soft);font-size:16px}
+.search svg{position:absolute;left:14px;top:14px;color:var(--mute)}
+select{height:46px;padding:0 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--soft);font-size:16px}
+.chips{margin-top:10px}.chip{height:38px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:transparent;font-size:14.5px;font-weight:600;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cat{display:flex;gap:14px;align-items:flex-start;margin-top:18px}.cat .big{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;font-size:15px;border:4px solid var(--bg);box-shadow:0 0 0 3px var(--ink)}
+.cat h2{font-size:clamp(22px,2.6vw,30px);font-weight:800;line-height:1.1}.cat p{margin:4px 0 0;color:var(--mute);max-width:75ch}
+.tip{margin-top:8px;font-size:14.5px;padding:8px 12px;border-left:3px solid var(--ink);background:var(--soft);border-radius:0 8px 8px 0;max-width:80ch}
+</style>
+<section class="band ctl" aria-label="Filter"><div class="wrap">
+  <div class="row">
+    <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+      <input id="q" type="search" placeholder="Suchen, z. B. ING, Kaffee, Tagesgeld" aria-label="Aktionen durchsuchen"></label>
+    <select id="sort" aria-label="Sortierung"><option value="neu">Neueste zuerst</option><option value="ende">Endet bald</option><option value="wert">Höchster Betrag</option></select>
+  </div>
+  <div class="row chips" id="chips"></div>
+  <div class="cat" id="cat"></div>
+</div></section>
+
+<style>
+.list{padding-top:12px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px 16px 12px;display:flex;flex-direction:column;gap:8px}
+.card.hid{opacity:.5}.ch{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--mute);flex-wrap:wrap}
+.dot{width:14px;height:14px;border-radius:50%;flex:none;background:var(--c);box-shadow:0 0 0 2px var(--card),0 0 0 3.5px var(--c)}
+.cn{font-weight:600;color:var(--ink)}.new{font-size:12px;font-weight:800;padding:1px 7px;border-radius:999px;background:var(--ink);color:var(--bg)}
+.card h3{font-size:17px;line-height:1.3;font-weight:700}.card h3 a{text-decoration:none}.card h3 a:hover{text-decoration:underline}
+.ds{margin:0;font-size:14.5px;color:var(--mute);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.mt{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:auto;padding-top:4px}
+.bd{font-weight:800;font-size:15px;padding:3px 10px;border-radius:8px;background:var(--c);color:var(--t);white-space:nowrap}
+.tg{font-size:13px;padding:3px 9px;border-radius:8px;background:var(--soft);white-space:nowrap}.tg.soon{background:color-mix(in srgb,#e6261f 15%,transparent);font-weight:600}
+.ac{display:flex;gap:6px;align-items:center;border-top:1px solid var(--line);padding-top:8px;margin-top:2px}
+.go{flex:1;display:flex;align-items:center;gap:6px;min-height:44px;font-weight:700;text-decoration:none;font-size:15px}
+.ib{width:44px;height:44px;border-radius:10px;border:0;background:transparent;cursor:pointer;display:grid;place-items:center;color:var(--mute)}
+.ib:hover{background:var(--soft)}.ib[aria-pressed=true]{color:#e69a00}
+.more{display:block;margin:22px auto 0;height:48px;padding:0 26px;border-radius:12px;border:1.5px solid var(--ink);background:transparent;font-weight:700;cursor:pointer}
+.empty{padding:36px 20px;text-align:center;border:1.5px dashed var(--line);border-radius:16px;color:var(--mute)}
+.empty button{margin-top:12px}
+</style>
+<main class="band list"><div class="wrap">
+  <div class="grid" id="grid" aria-live="polite"></div>
+  <button class="more" id="more" hidden>Weitere Aktionen zeigen</button>
+</div></main>
+
+<style>
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14.5px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px}
+footer h2{font-size:16px;font-weight:800;color:var(--ink);margin-bottom:6px}footer ul{margin:0;padding-left:18px}footer li{margin:3px 0}
+.src{list-style:none;padding:0!important}.src li{display:flex;gap:8px;align-items:center}.src i{width:9px;height:9px;border-radius:50%;background:var(--ok);flex:none}.src i.err{background:#e6261f}
+</style>
+<footer class="band"><div class="wrap cols">
+  <div><h2>So funktioniert's</h2><ul><li>Die Liste wird automatisch aus öffentlichen Deal-Feeds und Bank-Übersichten erstellt.</li><li>Abgelaufene Aktionen verschwinden von selbst, sobald ein Enddatum erkannt wird.</li><li>Stern = merken, Auge = ausblenden. Das speichert nur dein Browser.</li></ul></div>
+  <div><h2>Quellen</h2><ul class="src" id="src"></ul></div>
+  <div><h2>Wichtig</h2><p style="margin:0">Alle Angaben ohne Gewähr. Bedingungen ändern sich oft – vor jedem Abschluss die Aktionsseite lesen. Keine Anlage- oder Steuerberatung.</p></div>
+</div></footer>
+
+<script>
+{
+const CATS=[
+ {id:'alle',n:'Alle|Aktionen',c:'#0b0d10',t:'#fff',h:'Alle Aktionen',d:'Alles auf einen Blick, neueste zuerst. Wähle oben eine Station, um nur eine Kategorie zu sehen.'},
+ {id:'bank',n:'Konto|& Karte',c:'#0a5cff',t:'#fff',h:'Konto & Karte',d:'Startprämien für Girokonten und Kreditkarten. Meist nötig: Geldeingänge, ein paar Kartenzahlungen und eine Mindestlaufzeit.',tip:'Steuer: Prämien können als sonstige Einkünfte zählen. Unter 256 € im Jahr bleibt das steuerfrei (Freigrenze) – im Zweifel steuerlich beraten lassen.'},
+ {id:'geldanlage',n:'Tagesgeld|& Depot',c:'#00a3b4',t:'#fff',h:'Tagesgeld & Depot',d:'Neukundenzinsen, Depot- und Anlageprämien. Lockzinsen gelten meist nur wenige Monate – danach neu vergleichen.'},
+ {id:'kwk',n:'Freunde|werben',c:'#ffb400',t:'#111',h:'Freunde werben',d:'Prämien fürs Weiterempfehlen. Selbstwerbung ist oft ausgeschlossen, und die geworbene Person muss meist selbst Bedingungen erfüllen.'},
+ {id:'lebensmittel',n:'Lebensmittel|& Getränke',c:'#00a05a',t:'#fff',h:'Lebensmittel & Getränke',d:'Gratis testen und Geld zurück im Supermarkt: Produkt kaufen, Kassenbon hochladen, Geld kommt per Überweisung.'},
+ {id:'drogerie',n:'Drogerie|& Haushalt',c:'#d6218c',t:'#fff',h:'Drogerie & Haushalt',d:'Pflege, Haushalt und Tierbedarf mit voller oder teilweiser Erstattung – oft nur in bestimmten Drogerien.'},
+ {id:'gratis',n:'Gratis|& Freebies',c:'#94c11f',t:'#111',h:'Gratis & Freebies',d:'Kostenlose Testabos, Spiele, E-Books und lokale Gratis-Aktionen. Testabos rechtzeitig kündigen.'},
+ {id:'energie',n:'Strom|& Gas',c:'#e6261f',t:'#fff',h:'Strom & Gas',d:'Wechselboni und Cashback für Strom- und Gasverträge. Der Neukundenbonus wird oft erst nach 12 Monaten verrechnet.'},
+ {id:'mobilfunk',n:'Handy|& Internet',c:'#7b4ce0',t:'#fff',h:'Handy & Internet',d:'Tarife mit Cashback, Auszahlung oder Bonus für die Mitnahme der Rufnummer.'},
+ {id:'versicherung',n:'Versiche-|rung',c:'#8c5a2b',t:'#fff',h:'Versicherung',d:'Cashback und Boni beim Abschluss oder Wechsel von Versicherungen.'},
+ {id:'portale',n:'Portale|& Apps',c:'#ff6a13',t:'#111',h:'Cashback-Portale & Apps',d:'Portale und Apps, über die du dauerhaft beim Online-Shopping und im Supermarkt Geld zurückbekommst.'}
+];
+const CM=Object.fromEntries(CATS.map(c=>[c.id,c]));
+const CHIPS=[['star','Gemerkt'],['neu','Neukunden'],['ohne','Ohne Kauf'],['bald','Endet in 7 Tagen'],['gratis','Nur Gratis'],['hid','Ausgeblendete zeigen']];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^https?:\/\//i.test(u||'')?u:'#';
+const store={get(k,d){try{const v=localStorage.getItem('cr.'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('cr.'+k,JSON.stringify(v))}catch(e){}}};
+const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const day=s=>{if(!s)return null;const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const dleft=s=>Math.round((day(s)-today)/864e5);
+const fmtD=s=>{const d=day(s);return d.toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit',year:d.getFullYear()!==today.getFullYear()?'2-digit':undefined})};
+const ago=iso=>{const m=(now-new Date(iso))/6e4;if(m<60)return'gerade eben';if(m<1440)return`vor ${Math.round(m/60)} Std.`;const d=Math.round(m/1440);return d===1?'gestern':d<31?`vor ${d} Tagen`:`vor ${Math.round(d/30)} Mon.`};
+
+let ALL=[],DATA=null,cur='alle',limit=60;
+const stars=new Set(store.get('star',[])),hidden=new Set(store.get('hide',[]));
+const on=new Set();const last=store.get('last',now.getTime()-864e5);
+setTimeout(()=>store.set('last',now.getTime()),4000);
+$('#sort').value=store.get('sort','neu');
+
+const live=()=>ALL.filter(x=>!(x.end&&dleft(x.end)<0));
+const counts=()=>{const c={alle:0};for(const x of live()){if(hidden.has(x.id))continue;c.alle++;c[x.cat]=(c[x.cat]||0)+1}return c};
+
+function drawNet(){
+ const box=$('#netsc'),W=$('#net').clientWidth,n=CATS.length,narrow=W<760,cnt=counts();
+ let r,pts,H,SW,fs,gap;
+ if(!narrow){const pad=Math.max(44,W*.045);r=Math.min(24,Math.max(17,W/50));gap=(W-2*pad)/(n-1);const dy=Math.min(gap*.6,68);fs=Math.min(15,Math.max(12.5,W/84));const lab=fs*2.6+10;
+  const yT=lab+r+6,yB=yT+dy;H=yB+r+lab+8;SW=W;pts=CATS.map((c,i)=>{const lv=Math.floor((i+1)/2)%2;return{x:pad+gap*i,y:lv?yB:yT,up:!lv}})}
+ else{r=17;gap=90;const pad=46;fs=13;SW=pad*2+gap*(n-1);const y=r+12;H=y+r+fs*2.6+16;pts=CATS.map((c,i)=>({x:pad+gap*i,y,up:false}))}
+ let d=`M${pts[0].x} ${pts[0].y}`;
+ for(let i=1;i<n;i++){const p=pts[i-1],q=pts[i];if(p.y===q.y)d+=` L${q.x} ${q.y}`;else{const dy=Math.abs(q.y-p.y),a=p.x+(gap-dy)/2;d+=` L${a} ${p.y} L${a+dy} ${q.y} L${q.x} ${q.y}`}}
+ const st=CATS.map((c,i)=>{const p=pts[i],sel=c.id===cur,k=cnt[c.id]||0,[l1,l2]=c.n.split('|');const rr=c.id==='alle'?r*1.18:r;
+  const ly=p.up?[p.y-rr-10-fs*1.25,p.y-rr-10]:[p.y+rr+8+fs,p.y+rr+8+fs*2.25];
+  return `<g class="st${sel?' on':''}" data-c="${c.id}" tabindex="0" role="button" aria-pressed="${sel}" aria-label="${esc(c.h)}, ${k} Aktionen">
+   <rect x="${p.x-gap/2}" y="0" width="${gap}" height="${H}" fill="transparent"/>
+   <circle class="ring" cx="${p.x}" cy="${p.y}" r="${rr+7}" fill="none" stroke="${sel?'var(--ink)':'transparent'}" stroke-width="3"/>
+   <circle cx="${p.x}" cy="${p.y}" r="${rr+2}" fill="var(--bg)"/><g class="fg">
+   <circle cx="${p.x}" cy="${p.y}" r="${rr}" fill="${c.id==='alle'?'var(--ink)':c.c}" stroke="var(--bg)" stroke-width="4"/>
+   <text x="${p.x}" y="${p.y}" dy=".35em" text-anchor="middle" font-size="${rr*.78}" font-weight="800" fill="${c.id==='alle'?'var(--bg)':c.t}">${k}</text>
+   <text x="${p.x}" text-anchor="middle" font-size="${fs}" font-weight="${sel?800:600}" fill="var(--ink)"><tspan x="${p.x}" y="${ly[0]}">${esc(l1)}</tspan><tspan x="${p.x}" y="${ly[1]}">${esc(l2)}</tspan></text></g></g>`}).join('');
+ box.innerHTML=`<svg width="${SW}" height="${H}" viewBox="0 0 ${SW} ${H}" class="${cur!=='alle'?'dim':''}" role="group" aria-label="Kategorien">
+  <path d="${d}" fill="none" stroke="var(--ink)" stroke-width="${Math.round(r*.55)}" stroke-linejoin="round" stroke-linecap="round"/>${st}</svg>`;
+ if(narrow){const i=CATS.findIndex(c=>c.id===cur);box.scrollLeft=Math.max(0,pts[i].x-W/2)}
+}
+
+function chips(){$('#chips').innerHTML=CHIPS.map(([k,l])=>`<button class="chip" data-k="${k}" aria-pressed="${on.has(k)}">${l}${k==='star'?` (${stars.size})`:''}</button>`).join('')}
+
+function catHead(list){const c=CM[cur];$('#cat').innerHTML=`<div class="big" style="background:${cur==='alle'?'var(--ink)':c.c};color:${cur==='alle'?'var(--bg)':c.t}">${list.length}</div>
+ <div><h2>${esc(c.h)}</h2><p>${esc(c.d)}</p>${c.tip?`<div class="tip">${esc(c.tip)}</div>`:''}</div>`}
+
+function filtered(){const q=$('#q').value.trim().toLowerCase();
+ let l=live().filter(x=>(cur==='alle'||x.cat===cur)&&(on.has('hid')||!hidden.has(x.id)));
+ if(q)l=l.filter(x=>(x.title+' '+(x.desc||'')+' '+(x.merchant||'')+' '+x.src).toLowerCase().includes(q));
+ if(on.has('star'))l=l.filter(x=>stars.has(x.id));
+ if(on.has('neu'))l=l.filter(x=>(x.tags||[]).includes('Neukunden'));
+ if(on.has('ohne'))l=l.filter(x=>(x.tags||[]).includes('Ohne Kauf'));
+ if(on.has('bald'))l=l.filter(x=>x.end&&dleft(x.end)<=7);
+ if(on.has('gratis'))l=l.filter(x=>x.badge==='Gratis');
+ const s=$('#sort').value;
+ if(s==='neu')l.sort((a,b)=>(a.evergreen-b.evergreen)||b.pub.localeCompare(a.pub));
+ if(s==='ende')l.sort((a,b)=>(a.end?0:1)-(b.end?0:1)||(a.end||'').localeCompare(b.end||'')||b.pub.localeCompare(a.pub));
+ if(s==='wert')l.sort((a,b)=>(b.value||0)-(a.value||0)||b.pub.localeCompare(a.pub));
+ return l}
+
+const ICON={star:'<svg width="22" height="22" viewBox="0 0 24 24" fill="FILL" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg>',
+ eye:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3l18 18M10.6 6.1A10 10 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-3 3.5M6.5 7.6C4.3 9.2 3 12 3 12s4 6 9 6c1.4 0 2.7-.4 3.8-1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>',
+ out:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg>'};
+
+function card(x){const c=CM[x.cat]||CM.gratis,tags=[];
+ if(x.start&&dleft(x.start)>0)tags.push(`<span class="tg">startet ${fmtD(x.start)}</span>`);
+ if(x.end){const n=dleft(x.end);tags.push(`<span class="tg${n<=7?' soon':''}">${n===0?'endet heute':n===1?'endet morgen':`bis ${fmtD(x.end)} · noch ${n} Tage`}</span>`)}
+ for(const t of x.tags||[])if(t!=='Freunde werben'||x.cat!=='kwk')tags.push(`<span class="tg">${esc(t)}</span>`);
+ if(x.evergreen)tags.push('<span class="tg">Dauerhaft</span>');
+ const isNew=!x.curated&&new Date(x.seen).getTime()>last,st=stars.has(x.id),hd=hidden.has(x.id);
+ return `<article class="card${hd?' hid':''}" style="--c:${c.c};--t:${c.t}">
+ <div class="ch"><span class="dot"></span><span class="cn">${esc(c.h)}</span><span>· ${esc(x.merchant||x.src)}</span><span>· ${x.curated?(x.evergreen?esc(x.src):'Stand '+fmtD(x.pub.slice(0,10))):ago(x.pub)}</span>${isNew?'<span class="new">Neu</span>':''}</div>
+ <h3><a href="${esc(url(x.link))}" target="_blank" rel="noopener">${esc(x.title)}</a></h3>
+ ${x.desc?`<p class="ds">${esc(x.desc)}</p>`:''}
+ <div class="mt">${x.badge?`<span class="bd">${esc(x.badge)}</span>`:''}${tags.join('')}</div>
+ <div class="ac"><a class="go" href="${esc(url(x.link))}" target="_blank" rel="noopener">Zur Aktion ${ICON.out}</a>
+ <button class="ib" data-a="star" data-id="${esc(x.id)}" aria-pressed="${st}" aria-label="${st?'Nicht mehr merken':'Merken'}" title="Merken">${ICON.star.replace('FILL',st?'currentColor':'none')}</button>
+ <button class="ib" data-a="hide" data-id="${esc(x.id)}" aria-pressed="${hd}" aria-label="${hd?'Wieder einblenden':'Ausblenden'}" title="Ausblenden">${ICON.eye}</button></div></article>`}
+
+function render(){const l=filtered();catHead(l);chips();drawNet();
+ const g=$('#grid');
+ if(!l.length){const any=on.size||$('#q').value;g.innerHTML=`<div class="empty" style="grid-column:1/-1"><strong>Hier ist gerade nichts.</strong><br>${any?'Kein Treffer mit diesen Filtern.':'Die Liste füllt sich bei der nächsten automatischen Aktualisierung.'}${any?'<br><button class="chip" id="reset">Filter zurücksetzen</button>':''}</div>`}
+ else g.innerHTML=l.slice(0,limit).map(card).join('');
+ $('#more').hidden=l.length<=limit;$('#more').textContent=`Weitere ${Math.min(60,l.length-limit)} von ${l.length-limit} zeigen`}
+
+function status(){const u=new Date(DATA.updated),h=(now-u)/36e5,same=u.toDateString()===now.toDateString();
+ const t=u.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'}),dd=same?'heute':u.toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit'});
+ $('#stat').innerHTML=`<i class="${h<12?'ok':'old'}"></i><span>Stand: ${dd}, ${t} · ${counts().alle} Aktionen</span>`;
+ $('#oldnote').style.display=h>26?'block':'none';
+ $('#src').innerHTML=(DATA.sources||[]).map(s=>`<li><i class="${s.ok?'':'err'}"></i>${esc(s.name)}${s.ok?` · ${Number(s.count)||0}`:' · gerade nicht erreichbar'}</li>`).join('')+'<li><i></i>Bank-Übersichten (konto.org, biallo.de) · von Hand</li>'}
+
+function go(id){cur=CM[id]?id:'alle';limit=60;render()}
+addEventListener('hashchange',()=>go(location.hash.slice(1)));
+$('#netsc').addEventListener('click',e=>{const g=e.target.closest('.st');if(g)location.hash=g.dataset.c});
+$('#netsc').addEventListener('keydown',e=>{const g=e.target.closest('.st');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();location.hash=g.dataset.c}});
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const k=b.dataset.k;on.has(k)?on.delete(k):on.add(k);limit=60;render()});
+$('#grid').addEventListener('click',e=>{if(e.target.closest('#reset')){on.clear();$('#q').value='';render();return}
+ const b=e.target.closest('.ib');if(!b)return;const id=b.dataset.id,S=b.dataset.a==='star'?stars:hidden;S.has(id)?S.delete(id):S.add(id);
+ store.set('star',[...stars]);store.set('hide',[...hidden]);render()});
+$('#q').addEventListener('input',()=>{limit=60;render()});
+$('#sort').addEventListener('change',()=>{store.set('sort',$('#sort').value);render()});
+$('#more').addEventListener('click',()=>{limit+=60;render()});
+const ro=new ResizeObserver(()=>{if(DATA)drawNet()});ro.observe($('#net'));
+
+fetch('data/deals.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+ DATA=d;ALL=(d.deals||[]).filter(x=>x&&x.id&&x.title);status();go(location.hash.slice(1))
+}).catch(e=>{$('#stat').innerHTML='<i class="old"></i><span>Daten konnten nicht geladen werden</span>';
+ $('#grid').innerHTML=`<div class="empty" style="grid-column:1/-1"><strong>Die Aktionen konnten nicht geladen werden.</strong><br>Bitte die Seite neu laden. (${esc(e.message)})</div>`});
+}
+</script>
+</body>
+</html>
