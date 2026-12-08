@@ -1,0 +1,18 @@
+{
+  "hinweis": "Liste der Feeds, die automatisch abgerufen werden. 'kategorie' gilt, wenn kein Stichwort passt. 'nur_wenn' filtert Titel (regulärer Ausdruck). Mit \"aus\": true lässt sich eine Quelle abschalten.",
+  "quellen": [
+    {"name": "mydealz Geld zurück", "url": "https://www.mydealz.de/rss/gruppe/geld-zurueck", "kategorie": "gratis"},
+    {"name": "mydealz Finanzen", "url": "https://www.mydealz.de/rss/gruppe/vertraege-finanzen", "kategorie": "bank"},
+    {"name": "mydealz Freebies", "url": "https://www.mydealz.de/rss/gruppe/freebies", "kategorie": "gratis"},
+    {"name": "mydealz Strom", "url": "https://www.mydealz.de/rss/gruppe/stromtarif", "kategorie": "energie",
+     "nur_wenn": "cashback|bonus|prämie|payback|shoop|gutschrift|rabatt|€"},
+    {"name": "mydealz Handy und Internet", "url": "https://www.mydealz.de/rss/gruppe/telefon-internet", "kategorie": "mobilfunk",
+     "nur_wenn": "cashback|\\bcb\\b|bonus|prämie|auszahlung|gutschein|effektiv|gewinn|gratis|kostenlos|\\brnm\\b"},
+    {"name": "DealDoktor Gratis", "url": "https://www.dealdoktor.de/themenwelten/gratis/feed/", "kategorie": "gratis"},
+    {"name": "DealDoktor Finanzen", "url": "https://www.dealdoktor.de/themenwelten/banken-versicherung/feed/", "kategorie": "bank"},
+    {"name": "DealDoktor Lebensmittel", "url": "https://www.dealdoktor.de/themenwelten/lebensmittel/feed/", "kategorie": "lebensmittel",
+     "nur_wenn": "gratis|cashback|geld zurück|gzg|kostenlos|coupon|1\\+1|2 für 1|zurück"},
+    {"name": "DealDoktor Drogerie", "url": "https://www.dealdoktor.de/themenwelten/drogerie/feed/", "kategorie": "drogerie",
+     "nur_wenn": "gratis|cashback|geld zurück|gzg|kostenlos|coupon|1\\+1|2 für 1|zurück"}
+  ]
+}
