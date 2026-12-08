@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-08T18:28+01:00",
+"updated":"2026-12-08T22:15+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -24,7 +24,7 @@
 {
 "name":"mydealz Handy und Internet",
 "ok":true,
-"count":12
+"count":11
 },
 {
 "name":"DealDoktor Gratis",
@@ -47,8 +47,84 @@
 "count":2
 }
 ],
-"count":187,
+"count":190,
 "deals":[
+{
+"id":"1ebfe5f59d4c",
+"title":"[CLASH ROYALE] 1x 2 Sterne Truhe Gratis",
+"link":"https://www.mydealz.de/deals/clash-royale-1x-2-sterne-truhe-gratis-2891757",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"Clash Royale",
+"desc":"Über den Link bekommt ihr eine kostenlose 2 Sterne Truhe in Clash Royale. https://link.clashroyale.com/?action=voucher&code=b4acc758-100c-4d8d-87a6-9d6a6cd52ef0",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-08T20:30+01:00",
+"seen":"2026-12-08T22:15+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"7b49a9416a4c",
+"title":"(VST Plugin/ Standalone) Amped Omni Free guitar amp - Gitarrensimulation für Musikproduktion",
+"link":"https://www.mydealz.de/deals/vst-plugin-standalone-amped-omni-free-guitar-amp-gitarrensimulation-fur-musikproduktion-2891755",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":null,
+"desc":"Hi zusammen, aktuell gibt es wieder ein feines Freebie, verfügbar als VST3 Plugin, sowie Standalone Software. Einfach auf den \"Get free\" Button klicken und für 0€ kaufen: In der Free-Version ist schon viel …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-08T20:21+01:00",
+"seen":"2026-12-08T22:15+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"397ca1df59bd",
+"title":"DealDoktor Adventskalender – Türchen 8: LED-Lichtpaket von Lepro",
+"link":"https://www.dealdoktor.de/adventskalender-tuerchen-08/",
+"cat":"gratis",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Es wird gar nicht mehr richtig hell, oder? Wir vertreiben die winterliche Dunkelheit mit einem riesigen Licht-Paket! Hinter Türchen 8 verbirgt sich ein komplettes Smart-Lighting-Set von Lepro, mit dem ihr euer …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-08T19:13+01:00",
+"seen":"2026-12-08T10:10+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"d4ead979f63d",
+"title":"Kostenlosen Wasserhärte-Teststreifen bestellen!",
+"link":"https://www.mydealz.de/deals/kostenloser-wasserharte-teststreifen-bestellen-2891705",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"BRITA Wasserfilter",
+"desc":"Bei Brita könnt ihr einen kostenlosen Wasserhärte-Testreifen bestellen. Habe ich weiches oder hartes Wasser? Die Wasserhärte hat entscheidenden Einfluss auf den Geschmack von deinem Wasser: Bestimmte Stoffe …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-08T18:32+01:00",
+"seen":"2026-12-08T22:15+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"b0eefc26d5af",
 "title":"[Lokal Sentosa Island (Singapur)] 8:45-11:00 Kostenlose Gondelfahrt: Sensoryscape - Imbiah Lookout - Siloso Point",
@@ -56,11 +132,11 @@
 "cat":"gratis",
 "src":"mydealz Freebies",
 "merchant":null,
-"desc":"Wer gerade in Singapur ist und einen Ausflug nach Sentosa Island plant, kann ein Teilstück mit der Gondel umsonst fahren. Aktionszeitraum: 21.11. - 20.12.2027 Täglich: 8:45 - 11:00 (Ortszeit Singapur) Strecke …",
+"desc":"Wer gerade in Singapur ist und einen Ausflug nach Sentosa Island plant, kann ein Teilstück mit der Gondel umsonst fahren. Aktionszeitraum: 21.11. - 20.12.2026 Täglich: 8:45 - 11:00 (Ortszeit Singapur) Strecke …",
 "badge":"Gratis",
 "value":0.0,
 "start":"2026-11-21",
-"end":"2027-12-20",
+"end":"2026-12-20",
 "pub":"2026-12-08T17:54+01:00",
 "seen":"2026-12-08T18:28+01:00",
 "tags":[
@@ -1130,25 +1206,6 @@
 "tags":[
 "App"
 ],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"397ca1df59bd",
-"title":"DealDoktor Adventskalender – Türchen 8: LED-Lichtpaket von Lepro",
-"link":"https://www.dealdoktor.de/adventskalender-tuerchen-08/",
-"cat":"gratis",
-"src":"DealDoktor Gratis",
-"merchant":null,
-"desc":"Es wird gar nicht mehr richtig hell, oder? Wir vertreiben die winterliche Dunkelheit mit einem riesigen Licht-Paket! Hinter Türchen 8 verbirgt sich ein komplettes Smart-Lighting-Set von Lepro, mit dem ihr euer …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-08T00:01+01:00",
-"seen":"2026-12-08T10:10+01:00",
-"tags":[],
 "hot":null,
 "curated":false,
 "evergreen":false
