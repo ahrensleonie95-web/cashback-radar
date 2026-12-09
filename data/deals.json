@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-08T22:15+01:00",
+"updated":"2026-12-09T02:48+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -24,12 +24,12 @@
 {
 "name":"mydealz Handy und Internet",
 "ok":true,
-"count":11
+"count":10
 },
 {
 "name":"DealDoktor Gratis",
 "ok":true,
-"count":9
+"count":10
 },
 {
 "name":"DealDoktor Finanzen",
@@ -39,7 +39,7 @@
 {
 "name":"DealDoktor Lebensmittel",
 "ok":true,
-"count":0
+"count":1
 },
 {
 "name":"DealDoktor Drogerie",
@@ -47,8 +47,187 @@
 "count":2
 }
 ],
-"count":190,
+"count":199,
 "deals":[
+{
+"id":"05af325b2669",
+"title":"gratis lustiges Klett-Patch bei mooinzen über WhatsApp Anmeldung",
+"link":"https://www.dealdoktor.de/user-deals/gratis-lustiges-klett-patch-bei-mooinzen-ueber-whatsapp-anmeldung/",
+"cat":"gratis",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Mooinzen.de steht für Textilien mit besonderem Küstenhumor. Wenn man sich für den WhatsApp-Kanal anmeldet, gibt es zur Auswahl gratis sehr lustige Klett-Applikationen / Patches für Leute mit Humor: Man kann …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-09T02:01+01:00",
+"seen":"2026-12-09T02:48+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"1e469a29bd06",
+"title":"50% Rabatt auf Oro di Parma Tomatenprodukte 20% auf weitere Produkte Globus App Coupons",
+"link":"https://www.dealdoktor.de/user-deals/50-rabatt-auf-oro-di-parma-tomatenprodukte-20-auf-weitere-produkte-globus-app-coupons/",
+"cat":"lebensmittel",
+"src":"DealDoktor Lebensmittel",
+"merchant":null,
+"desc":"In der Globus-App gibt es aktuell bis 12.12.26 viele Rabattcoupons, die man vor dem Einkauf aktivieren soll und gut vor Weihnachten zum Sparen gebrauchen kann: – 50% auf Oro di Parma Dosentomsten stückig oder …",
+"badge":"50 % zurück",
+"value":0.5,
+"start":null,
+"end":"2026-12-12",
+"pub":"2026-12-09T01:41+01:00",
+"seen":"2026-12-09T02:48+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"1b88cdc0849c",
+"title":"[Crédit Agricole Deutschland] 3,50% p.a. + 100€ Bonus ab 10.000€, 12 Monate Festgeld (deutsche Einlagensicherung)",
+"link":"https://www.mydealz.de/deals/credit-agricole-deutschland-350-pa-100eur-bonus-ab-10000eur-12-monate-festgeld-deutsche-einlagensicherung-2891861",
+"cat":"geldanlage",
+"src":"mydealz Finanzen",
+"merchant":null,
+"desc":"Konditionen Zinssatz: 3,50% p. a., fest für 12 Monate (30/360) Bonus: einmalig 100 € ab 10.000 € Neuanlage Aktionszeitraum: 07.12.2026, 12 Uhr bis 04.01.2027, 12 Uhr Zinsgutschrift: monatlich aufs Girokonto …",
+"badge":"100 €",
+"value":100.0,
+"start":null,
+"end":"2027-01-04",
+"pub":"2026-12-09T00:22+01:00",
+"seen":"2026-12-09T02:48+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"954b463c788d",
+"title":"DealDoktor Adventskalender – Türchen 9: 2x Xiaomi 14 Ultra",
+"link":"https://www.dealdoktor.de/adventskalender-tuerchen-09/",
+"cat":"mobilfunk",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Hinter Türchen Nummer 9 verlosen wir nur heute 2x das Xiaomi 14 Ultra mit 16 GB RAM und 512 GB Speicher in Black im Wert von rund 750€ pro Gerät. Macht euch bereit für ein echtes Kamera-Flaggschiff! Türchen …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-09T00:01+01:00",
+"seen":"2026-12-09T02:48+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"4363f842c669",
+"title":"(Amazon Kindle) Special Delivery: A Standalone Holiday Romance (English Ebook) 4,5 Sterne 3,3k Bewertungen",
+"link":"https://www.mydealz.de/deals/amazon-kindle-special-delivery-a-standalone-holiday-romance-english-ebook-45-sterne-33k-bewertungen-2891835",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"Amazon",
+"desc":"Wer noch etwas Weihnachtslektüre sucht: Die englischsprachige Weihnachtsgeschichte Wrapped Up in Christmas gibt es aktuell gratis bei Amazon Kindle. This Christmas brings an unexpected gift… For years, quilt …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-08T23:45+01:00",
+"seen":"2026-12-09T02:48+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"08df34a88c74",
+"title":"(Amazon Kindle) Three Simple Rules (The Blindfold Club Book 1) (English) Ebook 4,3 Sterne 6,6k Bewertungen",
+"link":"https://www.mydealz.de/deals/amazon-kindle-three-simple-rules-the-blindfold-club-book-1-english-ebook-43-sterne-66k-bewertungen-2891831",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"Amazon",
+"desc":"Lust auf eine romantische Geschichte? Aktuell gibt es den ersten Band der Blindfold Club-Reihe kostenlos als Kindle eBook bei Amazon (Englisch). I would do anything for my dream job. Now I have to. In order to …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-08T23:41+01:00",
+"seen":"2026-12-09T02:48+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"f5a35c13e5c9",
+"title":"[PaysafeCard] 50€ + 5€ auf Amazon-Guthaben durch 10% Bonus auf Online Kauf einer PaysafeCard bis max. 5,00€ (evtl. personalisiert)",
+"link":"https://www.mydealz.de/deals/paysafecard-50eur-5eur-auf-amazon-guthaben-durch-10-bonus-auf-online-kauf-einer-paysafecard-bis-max-500eur-evtl-personalisiert-2891822",
+"cat":"versicherung",
+"src":"mydealz Finanzen",
+"merchant":"paysafecard",
+"desc":"Nabend zusammen! Soeben in meinem PaysafeCard-Konto entdeckt, ggfs. personalisiert: \"Hol dir einen Bonus von 10% Kaufe dir PaysafeCard online und du bekommst bis zu 5,00€ zurück auf dein Konto! Sicher dir …",
+"badge":"10 % zurück",
+"value":0.1,
+"start":null,
+"end":null,
+"pub":"2026-12-08T23:10+01:00",
+"seen":"2026-12-09T02:48+01:00",
+"tags":[
+"Personalisiert"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"d9a3f56254dc",
+"title":"(Lübbe Audio) Geisterjäger John Sinclair | Gratis Hörbuch | Sprecher: Dietmar Wunder | Höllische Nacht, heilige Nacht. u.a.",
+"link":"https://www.mydealz.de/deals/lubbe-audio-geisterjager-john-sinclair-gratis-horbuch-sprecher-dietmar-wunder-hollische-nacht-heilige-nacht-ua-2891816",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"Acast",
+"desc":"Hallo, im Podcast von Lübbe Audio veröffentlicht der Verlag von Zeit zu Zeit eine Gratisfolge. Hier im Deal gibt es ein paar Weihnachts-Specials. Geisterjäger John Sinclair ist die erfolgreichste …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-08T22:47+01:00",
+"seen":"2026-12-09T02:48+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"de272545aa12",
+"title":"Deblock: 20 - 200€ Werbeprämie pro Neukunde - 3 x 5 € Kartenumsatz erforderlich",
+"link":"https://www.mydealz.de/deals/deblock-20-200eur-werbepramie-pro-neukunde-3-x-5-eur-kartenumsatz-erforderlich-2891806",
+"cat":"kwk",
+"src":"mydealz Finanzen",
+"merchant":"Deblock",
+"desc":"Deblock bietet wieder eine Freunde-werben-Freunde Aktion mit einer zufälligen Prämie zwischen 20 und 200€ an. Die Kampagne ist erfahrungsgemäß sehr wahrscheinlich personalisiert. Voraussetzungen für geworbene …",
+"badge":"200 €",
+"value":200.0,
+"start":null,
+"end":null,
+"pub":"2026-12-08T22:23+01:00",
+"seen":"2026-12-09T02:48+01:00",
+"tags":[
+"Neukunden",
+"Freunde werben",
+"Personalisiert"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"1ebfe5f59d4c",
 "title":"[CLASH ROYALE] 1x 2 Sterne Truhe Gratis",
