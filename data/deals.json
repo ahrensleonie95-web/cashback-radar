@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-09T02:48+01:00",
+"updated":"2026-12-09T07:00+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -47,8 +47,46 @@
 "count":2
 }
 ],
-"count":199,
+"count":201,
 "deals":[
+{
+"id":"a85af6c26a8b",
+"title":"[BMWSB] PIXI-Buch: Hanna und Jacob und das Stadt-Land-Fest | bis 20 Exemplare gratis bestellen",
+"link":"https://www.mydealz.de/deals/bmwsb-pixi-buch-hanna-und-jacob-und-das-stadt-land-fest-bis-20-exemplare-gratis-bestellen-2791418",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":null,
+"desc":"Gude, hier kostenlos bestellbar das PIXI-Buch Hanna und Jacob und das Stadt-Land-Fest. Beschreibung: Ein Ministerium für das Zuhause - das ist das Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen. …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-09T06:17+01:00",
+"seen":"2026-12-09T07:00+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"7bb2d640dc6f",
+"title":"gratis A4 Kalender 2027 in humorvoller Küstenoptik gratis bei mooinzen ab 60€ MBW",
+"link":"https://www.dealdoktor.de/user-deals/gratis-a4-kalender-2027-in-humorvoller-kuestenoptik-gratis-bei-mooinzen-ab-60e-mbw/",
+"cat":"gratis",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Wenn man bei mooinzen im Onlineshop für 60€ bestellt, landet automatisch ein gratis Kalender 2027 in eurem Warenkorb. Der Kalender ist im A4-Format, jeden Monat gibt es lustige Sprüche rund um das Küstenleben …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-09T03:55+01:00",
+"seen":"2026-12-09T07:00+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"05af325b2669",
 "title":"gratis lustiges Klett-Patch bei mooinzen über WhatsApp Anmeldung",
