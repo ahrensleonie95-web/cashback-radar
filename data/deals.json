@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-10T03:15+01:00",
+"updated":"2026-12-10T07:10+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -39,7 +39,7 @@
 {
 "name":"DealDoktor Lebensmittel",
 "ok":true,
-"count":1
+"count":2
 },
 {
 "name":"DealDoktor Drogerie",
@@ -47,8 +47,105 @@
 "count":0
 }
 ],
-"count":371,
+"count":376,
 "deals":[
+{
+"id":"2251e4014d8d",
+"title":"2 Monate Spotify Premium kostenlos für Studierende",
+"link":"https://www.mydealz.de/deals/2-monate-spotify-premium-kostenlos-fur-studierende-2892668?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=2-monate-spotify-premium-kostenlos-fur-studierende-2892668",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"Spotify",
+"desc":"2 Monate Spotify Premium kostenlos für Studierende Danach nur 6,99 €/Monat. Jederzeit kündbar. Das Abo ist nur verfügbar für Studierende, die an einer berechtigten, akkreditierten Hochschule eingeschrieben …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-10T07:06+01:00",
+"seen":"2026-12-10T07:10+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"390676471f88",
+"title":"Telekom Weihnachtsbaum kostenlos 2026: Gratis-Tanne über Magenta Moments bei OBI sichern",
+"link":"https://www.dealdoktor.de/telekom-obi-weihnachtsbaum/",
+"cat":"mobilfunk",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Die Vorweihnachtszeit wird teuer genug – da kommt ein echtes Gratis-Geschenk von der Telekom wie gerufen! Über das Treueprogramm Magenta Moments sichern sich Privatkunden wieder einen kostenlosen …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-10T07:00+01:00",
+"seen":"2026-12-08T10:10+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"2469ea638488",
+"title":"2 für 3 Coupon Airfryer Fix Produkte von Maggi",
+"link":"https://www.dealdoktor.de/user-deals/2-fuer-3-coupon-airfryer-fix-produkte-von-maggi/",
+"cat":"lebensmittel",
+"src":"DealDoktor Lebensmittel",
+"merchant":null,
+"desc":"Von Maggi gibtces aktuell einen 3 für 2 Coupon auf Airfryer Fixtüten wie Knusperhähnchen, Knusperwedges, Knusperschnitzel. Es gibt natürlich mehr Sorten, einsehbar im Dealbutton bei Maggi. Der Coupon gilt bis …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":"2026-12-31",
+"pub":"2026-12-10T06:47+01:00",
+"seen":"2026-12-10T07:10+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"06e68ff1beb8",
+"title":"5€ coupon am 11.12.26 in der Lidl App. [65€ MEW]",
+"link":"https://www.mydealz.de/deals/5eur-coupon-am-111226-in-der-lidl-app-2892616?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=5eur-coupon-am-111226-in-der-lidl-app-2892616",
+"cat":"lebensmittel",
+"src":"mydealz Freebies",
+"merchant":"Lidl",
+"desc":"Moin zusammen, mir ist im Adventskalender etwas aufgefallen: Hinter dem Türchen vom 11.12. ist schon vorab ein Bild zu sehen, auf dem ein 5-€-Rabattcoupon abgebildet ist (siehe Screenshot). Ich habe das mit …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-10T06:17+01:00",
+"seen":"2026-12-10T07:10+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"9204325241b0",
+"title":"COMPUTER BILD: Ashampoo Color 8 kostenlose Vollversion – Fotos mit KI-Filtern optimieren und kreativ bearbeiten",
+"link":"https://www.mydealz.de/deals/computer-bild-ashampoo-color-8-kostenlose-vollversion-fotos-mit-ki-filtern-optimieren-und-kreativ-bearbeiten-2892656?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=computer-bild-ashampoo-color-8-kostenlose-vollversion-fotos-mit-ki-filtern-optimieren-und-kreativ-bearbeiten-2892656",
+"cat":"drogerie",
+"src":"mydealz Freebies",
+"merchant":"COMPUTER BILD",
+"desc":"Auch heute könnt Ihr Euch im COMPUTER BILD Adventskalender 2026 eine kostenlose Vollversion sichern. Mit Ashampoo Color #8 erwartet Euch diesmal eine vielseitige Bildbearbeitungssoftware für Windows mit …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-10T06:14+01:00",
+"seen":"2026-12-10T07:10+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"dc8e427a0fce",
 "title":"Amazon music unlimited über shoop, 12€ Cashback + 3 Monate gratis, Neukunden",
@@ -76,7 +173,7 @@
 "link":"https://www.mydealz.de/deals/mcdonalds-co-la-la-04l-gratis-kostenlos-2892624?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=mcdonalds-co-la-la-04l-gratis-kostenlos-2892624",
 "cat":"gratis",
 "src":"mydealz Freebies",
-"merchant":null,
+"merchant":"McDonald's",
 "desc":"Am 15.12.2026 gibt es bei McDonalds die Co La La! 0,4 l gratis mit der McDonalds App.",
 "badge":"Gratis",
 "value":0.0,
@@ -84,6 +181,27 @@
 "end":null,
 "pub":"2026-12-10T01:58+01:00",
 "seen":"2026-12-10T03:15+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"2687e56901dc",
+"title":"[Globus Markthalle] 1 Hefeteigbrezel 110g gratis im Adventskalender in der App",
+"link":"https://www.mydealz.de/deals/globus-markthalle-1-hefeteigbrezel-110g-gratis-im-adventskalender-in-der-app-2892614?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=globus-markthalle-1-hefeteigbrezel-110g-gratis-im-adventskalender-in-der-app-2892614",
+"cat":"lebensmittel",
+"src":"mydealz Freebies",
+"merchant":"GLOBUS",
+"desc":"Heute gibt es im Globus Adventskalender 1 Hefeteigbrezel 110g gratis. Einlösbar bis 12.12.",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":"2026-12-12",
+"pub":"2026-12-10T01:29+01:00",
+"seen":"2026-12-10T07:10+01:00",
 "tags":[
 "App"
 ],
@@ -311,14 +429,16 @@
 "cat":"bank",
 "src":"mydealz Finanzen",
 "merchant":"TF Bank",
-"desc":"Im Aktionszeitraum vom 9. bis 20. Dezember 2026 erhalten Sie 1 % Cashback auf Ihre Einkäufe, insgesamt bis zu 50 €. TNB",
+"desc":"Im Aktionszeitraum vom 9. bis 20. Dezember 2026 erhalten Sie 1 % Cashback auf Ihre Einkäufe, insgesamt bis zu 50 €. Personalisiert. TNB",
 "badge":"1 % zurück",
 "value":0.01,
 "start":null,
 "end":"2026-12-20",
 "pub":"2026-12-09T19:57+01:00",
 "seen":"2026-12-09T22:30+01:00",
-"tags":[],
+"tags":[
+"Personalisiert"
+],
 "hot":null,
 "curated":false,
 "evergreen":false
@@ -1273,25 +1393,6 @@
 "Personalisiert",
 "App"
 ],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"390676471f88",
-"title":"Telekom Weihnachtsbaum kostenlos 2026: Gratis-Tanne über Magenta Moments bei OBI sichern",
-"link":"https://www.dealdoktor.de/telekom-obi-weihnachtsbaum/",
-"cat":"mobilfunk",
-"src":"DealDoktor Gratis",
-"merchant":null,
-"desc":"Die Vorweihnachtszeit wird teuer genug – da kommt ein echtes Gratis-Geschenk von der Telekom wie gerufen! Über das Treueprogramm Magenta Moments sichern sich Privatkunden wieder einen kostenlosen …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-09T11:30+01:00",
-"seen":"2026-12-08T10:10+01:00",
-"tags":[],
 "hot":null,
 "curated":false,
 "evergreen":false
