@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-12T22:32+01:00",
+"updated":"2026-12-13T03:11+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -24,7 +24,7 @@
 {
 "name":"mydealz Handy und Internet",
 "ok":true,
-"count":20
+"count":21
 },
 {
 "name":"DealDoktor Gratis",
@@ -47,8 +47,105 @@
 "count":1
 }
 ],
-"count":475,
+"count":477,
 "deals":[
+{
+"id":"4ed240ffd98c",
+"title":"Netto Adventskalender 13.12 mit Gratis Coupon für 4x gratis Versuche bei Faber",
+"link":"https://www.mydealz.de/deals/netto-adventskalender-1312-mit-gratis-coupon-fur-4x-gratis-versuche-bei-faber-2894426?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=netto-adventskalender-1312-mit-gratis-coupon-fur-4x-gratis-versuche-bei-faber-2894426",
+"cat":"lebensmittel",
+"src":"mydealz Freebies",
+"merchant":null,
+"desc":"Im heutigen Adventskalender von netto in der App gibt es einen Coupon für 4x gratis Spiele. Einfach Adventskalender in der App öffnen und Anweisungen folgen.",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-13T01:33+01:00",
+"seen":"2026-12-13T03:11+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"70478f8f408c",
+"title":"O&O DiskImage 22 Premium – Backup-Software (Windows 10/11) kostenlos",
+"link":"https://www.mydealz.de/deals/oo-diskimage-22-premium-backup-software-windows-1011-kostenlos-2894418?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=oo-diskimage-22-premium-backup-software-windows-1011-kostenlos-2894418",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"COMPUTER BILD",
+"desc":"O&O DiskImage 22 Premium gibt es aktuell als kostenlose Vollversion im COMPUTER BILD-Download-Adventskalender. Man bekommt dauerhaft eine Lizenz für Version 22 und muss sich dafür mit seiner E-Mail-Adresse …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-13T00:54+01:00",
+"seen":"2026-12-13T03:11+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"b2532b8da0d3",
+"title":"Nero TuneItUp Pro - kostenlos",
+"link":"https://www.mydealz.de/deals/nero-tuneitup-pro-kostenlos-2894416?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=nero-tuneitup-pro-kostenlos-2894416",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"CHIP",
+"desc":"Gratis: Nero TuneItUp Pro (Jahreslizenz) statt 19,24 € CHIP verschenkt im Adventskalender die Vollversion Nero TuneItUp Pro als Jahreslizenz. Die Software pflegt und optimiert Windows 10 und 11 mit wenigen …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-13T00:44+01:00",
+"seen":"2026-12-13T03:11+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"395eed339323",
+"title":"Ascory Bank Tagesgeld: ab 01.01.2027 dauerhaft 3,00%, ab 2.500 EUR Einlage",
+"link":"https://www.mydealz.de/deals/ascory-bank-tagesgeld-ab-01012027-dauerhaft-300-ab-2500-eur-einlage-2894401?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=ascory-bank-tagesgeld-ab-01012027-dauerhaft-300-ab-2500-eur-einlage-2894401",
+"cat":"geldanlage",
+"src":"mydealz Finanzen",
+"merchant":null,
+"desc":"Die Ascory Bank erhöht zum 01.01.2027 die Zinsen für Tagesgeld auf 3,00%. Im Gegensatz zu diversen anderen Tagesgeldangeboten handelt es sich hier nicht um einen Aktionszinssatz, der nach 3-4 Monaten abläuft. …",
+"badge":null,
+"value":0.0,
+"start":"2027-01-01",
+"end":null,
+"pub":"2026-12-13T00:14+01:00",
+"seen":"2026-12-13T03:11+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"3f92c046d179",
+"title":"DealDoktor Adventskalender – Türchen 13: Google Pixel 11",
+"link":"https://www.dealdoktor.de/adventskalender-tuerchen-13/",
+"cat":"mobilfunk",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Wir haben bereits den 3. Advent! Die dritte Kerze brennt, Weihnachten rückt mit großen Schritten näher und hinter Türchen Nr. 13 wartet heute ein richtig großer Gewinn auf euch. Macht euch bereit für ein …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-13T00:01+01:00",
+"seen":"2026-12-13T03:11+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"fe5304a4b18d",
 "title":"[NDR / ARD Sounds] Die Pfefferkörner – 60 Hörspiele kostenlos | 25 Stunden Hörspaß inkl. kompletter erster Staffel von 1999 | Ohne Anmeldung",
@@ -63,6 +160,25 @@
 "end":null,
 "pub":"2026-12-12T22:30+01:00",
 "seen":"2026-12-12T22:32+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"bd992f03c2fe",
+"title":"Handyvertrag Sparhandy Motorola Signature 27 (256 GB) Vodafone Smart S GigaKombi (2026) 24 Monate für 34,99€ im Monat, effektiv gratis",
+"link":"https://www.mydealz.de/deals/sparhandy-handyvertrag-mit-motorola-signature-27-256-gb-vodafone-smart-s-gigakombi-2026-24-monate-fur-3499eur-im-monat-49995eur-einmalig-2894355?utm_source=rss&utm_medium=rss&utm_campaign=group-telefon-internet&utm_content=sparhandy-handyvertrag-mit-motorola-signature-27-256-gb-vodafone-smart-s-gigakombi-2026-24-monate-fur-3499eur-im-monat-49995eur-einmalig-2894355",
+"cat":"mobilfunk",
+"src":"mydealz Handy und Internet",
+"merchant":"Sparhandy",
+"desc":"Moin, Bei Sparhandy gibt es das Motorola Signature 27 mit 256GB Speicher in den Farben PANTONE Coal Smoke ( schwarz ) und PANTONE Capulet Olive ( grün) für 24 Monate zu je 39,99 € im Monat im Vodafone Smart S …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-12T22:22+01:00",
+"seen":"2026-12-13T03:11+01:00",
 "tags":[],
 "hot":null,
 "curated":false,
@@ -704,7 +820,7 @@
 "link":"https://www.mydealz.de/deals/gratis-weihnachtskarten-verschicken-bei-dm-2894022?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=gratis-weihnachtskarten-verschicken-bei-dm-2894022",
 "cat":"drogerie",
 "src":"mydealz Freebies",
-"merchant":null,
+"merchant":"dm",
 "desc":"Frankierte Weihnachtskarten bei dm verschicken. 3 Motive/Texte zur Auswahl. Bereits frankiert. Nur noch beschriften (und mit eigenen Aufklebern aufhübschen) und ab geht die (gratis) Post! Vermutlich …",
 "badge":"Gratis",
 "value":0.0,
@@ -1211,27 +1327,6 @@
 "pub":"2026-12-11T19:03+01:00",
 "seen":"2026-12-11T03:09+01:00",
 "tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"4a16d99d6414",
-"title":"[Lokal: Schwalbach am Taunus / Eschborn] Gratis Premium-Autowäsche bei IMO Car Wash (Registrierung bis 12.12.)",
-"link":"https://www.mydealz.de/deals/lokal-schwalbach-am-taunus-eschborn-gratis-premium-autowasche-bei-imo-car-wash-registrierung-bis-1212-2893749?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=lokal-schwalbach-am-taunus-eschborn-gratis-premium-autowasche-bei-imo-car-wash-registrierung-bis-1212-2893749",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":null,
-"desc":"Zur Neueröffnung der IMO Car Wash Waschanlage in Schwalbach am Taunus / Eschborn gibt es aktuell eine kostenlose Premium-Wäsche nach kurzer Registrierung. So funktioniert's: 1. Bis spätestens 12. Dezember über …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":"2026-12-12",
-"pub":"2026-12-11T18:42+01:00",
-"seen":"2026-12-11T18:54+01:00",
-"tags":[
-"Lokal"
-],
 "hot":null,
 "curated":false,
 "evergreen":false
@@ -3451,27 +3546,6 @@
 "evergreen":false
 },
 {
-"id":"2687e56901dc",
-"title":"[Globus Markthalle] 1 Hefeteigbrezel 110g gratis im Adventskalender in der App",
-"link":"https://www.mydealz.de/deals/globus-markthalle-1-hefeteigbrezel-110g-gratis-im-adventskalender-in-der-app-2892614?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=globus-markthalle-1-hefeteigbrezel-110g-gratis-im-adventskalender-in-der-app-2892614",
-"cat":"lebensmittel",
-"src":"mydealz Freebies",
-"merchant":"GLOBUS",
-"desc":"Heute gibt es im Globus Adventskalender 1 Hefeteigbrezel 110g gratis. Einlösbar bis 12.12.",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":"2026-12-12",
-"pub":"2026-12-10T01:29+01:00",
-"seen":"2026-12-10T07:10+01:00",
-"tags":[
-"App"
-],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"698fac1f89ee",
 "title":"quirion - 100 € Prämie mit Code RENTE26 - Depot + Sparplan",
 "link":"https://www.mydealz.de/deals/quirion-100-eur-pramie-mit-code-rente26-depot-sparplan-2892605?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=quirion-100-eur-pramie-mit-code-rente26-depot-sparplan-2892605",
@@ -5068,25 +5142,6 @@
 "evergreen":false
 },
 {
-"id":"c95b761fbb22",
-"title":"Back Then - Playstation 5 kostenlos (PSN, Steam)",
-"link":"https://www.mydealz.de/deals/back-then-playstation-5-kostenlos-psn-2891996",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"PlayStation",
-"desc":"Moinsen, im Playstation Store bekommt ihr das Spiel Back Then - Playstation 5 kostenlos. Normalerweise kostet es 14,99€ . Viel Spaß :) Update: Auch bei Steam verfügbar [shortcode id=\"20349088\"/] Hauptmerkmale …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-09T08:23+01:00",
-"seen":"2026-12-09T11:15+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"a44d6238d880",
 "title":"[ING] 3,75% Zinsen p.a. für 3 Monate auf dem Extra-Konto (Tagesgeld / Bestandskunden) (personalisiert)",
 "link":"https://www.mydealz.de/deals/ing-375-zinsen-pa-fur-3-monate-auf-dem-extra-konto-personalisiert-2891994",
@@ -5123,27 +5178,6 @@
 "seen":"2026-12-09T22:30+01:00",
 "tags":[
 "Personalisiert"
-],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"1e469a29bd06",
-"title":"50% Rabatt auf Oro di Parma Tomatenprodukte 20% auf weitere Produkte Globus App Coupons",
-"link":"https://www.dealdoktor.de/user-deals/50-rabatt-auf-oro-di-parma-tomatenprodukte-20-auf-weitere-produkte-globus-app-coupons/",
-"cat":"lebensmittel",
-"src":"DealDoktor Lebensmittel",
-"merchant":null,
-"desc":"In der Globus-App gibt es aktuell bis 12.12.26 viele Rabattcoupons, die man vor dem Einkauf aktivieren soll und gut vor Weihnachten zum Sparen gebrauchen kann: – 50% auf Oro di Parma Dosentomsten stückig oder …",
-"badge":"50 % zurück",
-"value":0.5,
-"start":null,
-"end":"2026-12-12",
-"pub":"2026-12-09T01:41+01:00",
-"seen":"2026-12-09T02:48+01:00",
-"tags":[
-"App"
 ],
 "hot":null,
 "curated":false,
