@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-15T03:07+01:00",
+"updated":"2026-12-15T07:06+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -47,8 +47,90 @@
 "count":0
 }
 ],
-"count":512,
+"count":516,
 "deals":[
+{
+"id":"5c49f22aaa8d",
+"title":"Apocalypse Wasteland HUD [WearOS Watchface][Google Play Store]",
+"link":"https://www.mydealz.de/deals/apocalypse-wasteland-hud-wearos-watchfacegoogle-play-store-2895726?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=apocalypse-wasteland-hud-wearos-watchfacegoogle-play-store-2895726",
+"cat":"drogerie",
+"src":"mydealz Freebies",
+"merchant":"Google Play",
+"desc":"Im Play Store gibt's aktuell das Watchface \"Apocalypse Wasteland HUD\" für 0€. Viel Spaß. kompatibel mit WearOS Smartwatches Companion App vorhanden - Nutzer die aktuell keine kompatible Smartwatch haben …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-15T06:59+01:00",
+"seen":"2026-12-15T07:06+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"ed10512c3e1e",
+"title":"Tagesgeld mit 6% bis 10k bei Scalable Capital für Neukunden bis 1.3.27 Vorankündigung bei bild.de",
+"link":"https://www.mydealz.de/deals/tagesgeld-bis-10k-bei-scalable-capital-fur-neukunden-bis-1327-vorankundigung-bei-bildde-2895714?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=tagesgeld-bis-10k-bei-scalable-capital-fur-neukunden-bis-1327-vorankundigung-bei-bildde-2895714",
+"cat":"geldanlage",
+"src":"mydealz Finanzen",
+"merchant":"Scalable Capital",
+"desc":"Als Frühaufsteher folgende Vorankündigung bei Bild (Scalable hat das noch nicht auf der Webseite) entdeckt: \"Der Kampf der Banken um unser Erspartes wird härter! Jetzt legt die Münchner Online-Bank Scalable …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":"2027-03-01",
+"pub":"2026-12-15T06:37+01:00",
+"seen":"2026-12-15T07:06+01:00",
+"tags":[
+"Neukunden"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"c61be3e66b4e",
+"title":"BBVA Tagesgeld 4,25% p.a. 4 Monate (inkl. Girokonto) mit 124€ Bonus via check24 (ab 5000€ Anlage)",
+"link":"https://www.mydealz.de/deals/bbva-tagesgeld-425-pa-inkl-girokonto-mit-124eur-bonus-ab-5000eur-anlage-2895711?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=bbva-tagesgeld-425-pa-inkl-girokonto-mit-124eur-bonus-ab-5000eur-anlage-2895711",
+"cat":"bank",
+"src":"mydealz Finanzen",
+"merchant":"BBVA",
+"desc":"Die BBVA erhöht ihr Tagesgeld heute auf 4,25% p.a. Dauerhaft kostenloses Girokonto mit kostenloser Debitkarte 4,25 Zinsen p. a. und 4,25 % Cashback für jeweils 4 Monate, monatlich ausgezahlt Danach …",
+"badge":"124 €",
+"value":124.0,
+"start":"2026-09-15",
+"end":null,
+"pub":"2026-12-15T06:29+01:00",
+"seen":"2026-12-15T07:06+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"b48ec390f97c",
+"title":"Stellantis 4,0% p.a. Tagesgeld 4 Monate garantiert bis 100.000€, Neukunden, eID möglich",
+"link":"https://www.mydealz.de/deals/stellantis-40-pa-tagesgeld-4-monate-garantiert-bis-100000eur-neukunden-eid-moglich-2895708?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=stellantis-40-pa-tagesgeld-4-monate-garantiert-bis-100000eur-neukunden-eid-moglich-2895708",
+"cat":"geldanlage",
+"src":"mydealz Finanzen",
+"merchant":"Stellantis",
+"desc":"Die Stellantis erhöht ihren Tagesgeld Zins auf nun 4,00 % p.a. für 4 Monate Garantiert. Einzelheiten: 4,00% p.a. Zinsen 4 Monate Garantiert bis Einlagen in Höhe von 100.000€ DE IBAN Zinszahlung monatlich …",
+"badge":"4,0 % Zinsen",
+"value":0.04,
+"start":null,
+"end":null,
+"pub":"2026-12-15T06:14+01:00",
+"seen":"2026-12-15T07:06+01:00",
+"tags":[
+"Neukunden"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"adafb4e9865c",
 "title":"E-Book-Paket Windows 11 - kostenlos - (4 Ratgeber als PDF) von Markt+Technik",
@@ -473,7 +555,7 @@
 },
 {
 "id":"518876bbfd59",
-"title":"ENDET MORGEN ⏰ 200€ + 50€ vom Doc für das ING Girokonto (+ 4,00% Zinsen p.a. für 4 Monate)",
+"title":"ENDET HEUTE ⏰ 200€ + 50€ vom Doc für das ING Girokonto (+ 4,00% Zinsen p.a. für 4 Monate)",
 "link":"https://www.dealdoktor.de/ing-girokonto-bonus-deal/",
 "cat":"bank",
 "src":"DealDoktor Finanzen",
