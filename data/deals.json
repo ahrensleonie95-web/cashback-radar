@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T22:00+01:00",
+"updated":"2026-12-17T02:27+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -39,7 +39,7 @@
 {
 "name":"DealDoktor Lebensmittel",
 "ok":true,
-"count":2
+"count":1
 },
 {
 "name":"DealDoktor Drogerie",
@@ -47,8 +47,124 @@
 "count":0
 }
 ],
-"count":552,
+"count":554,
 "deals":[
+{
+"id":"cb1b7a01ae54",
+"title":"Ashampoo File Renamer – Vollversion kostenlos (Windows)",
+"link":"https://www.mydealz.de/deals/ashampoo-file-renamer-vollversion-kostenlos-windows-2896831?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=ashampoo-file-renamer-vollversion-kostenlos-windows-2896831",
+"cat":"drogerie",
+"src":"mydealz Freebies",
+"merchant":"COMPUTER BILD",
+"desc":"Im COMPUTER BILD Download-Adventskalender gibt es heute den Ashampoo File Renamer als Vollversion gratis. Das Tool benennt hunderte Dateien auf einmal um, zum Beispiel Fotos, Musik und Dokumente. Funktionen …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-17T00:59+01:00",
+"seen":"2026-12-17T02:27+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"8c3372de93c7",
+"title":"Operation Center 2025 Premium – Vollversion kostenlos (Dateimanager, Windows 10/11)",
+"link":"https://www.mydealz.de/deals/operation-center-2025-premium-vollversion-kostenlos-dateimanager-windows-1011-2896829?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=operation-center-2025-premium-vollversion-kostenlos-dateimanager-windows-1011-2896829",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"CHIP",
+"desc":"Im CHIP-Adventskalender gibt es die Vollversion von Operation Center 2025 Premium gratis. Das ist ein Dateimanager für Windows 10 und 11 und eine Alternative zum Windows Explorer. Funktionen: Zwei Dateifenster …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-17T00:54+01:00",
+"seen":"2026-12-17T02:27+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"f0c2fad66e12",
+"title":"Tarifcheck - 15€ von Spartanien oder 30€ beim Tarifcheck Partnerprogramm + bis zu 180€ Bonus je Eröffnung eines Kontos (Tagesgeld, Festgeld)",
+"link":"https://www.mydealz.de/deals/tarifcheck-spartanien-15-eur-von-spartanien-sowie-bis-zu-180-eur-bonus-pro-neueroffnung-eines-kontos-tagesgeld-oder-festgeld-2896819?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=tarifcheck-spartanien-15-eur-von-spartanien-sowie-bis-zu-180-eur-bonus-pro-neueroffnung-eines-kontos-tagesgeld-oder-festgeld-2896819",
+"cat":"geldanlage",
+"src":"mydealz Finanzen",
+"merchant":"Spartanien",
+"desc":":) Auf Spartanien bzw. Tarifcheck gibt es für euch bei Eröffnung eines Tagesgeldkontos oder Festgeldkontos 15€ von Spartanien und bis zu 180€ Bonus . @Tima hat darauf hingewiesen, dass es beim …",
+"badge":"180 €",
+"value":180.0,
+"start":null,
+"end":null,
+"pub":"2026-12-17T00:14+01:00",
+"seen":"2026-12-17T02:27+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"651939b03159",
+"title":"DealDoktor Adventskalender – Türchen 17: 5x 50€ Lidl-Gutschein",
+"link":"https://www.dealdoktor.de/adventskalender-tuerchen-17/",
+"cat":"lebensmittel",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Leute, nur noch 7 Tage bis Heiligabend! Der Kühlschrank will für die Feiertage gefüllt werden, und genau dabei helfen wir euch heute ein bisschen. Hinter Türchen Nr. 17 warten nämlich 5x 50€ Lidl-Gutscheine im …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-17T00:01+01:00",
+"seen":"2026-12-17T02:27+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"8477eaa35008",
+"title":"3,95% Tagesgeldaktion Suresse Direktbank für Bestandskunden für 3 Monate",
+"link":"https://www.mydealz.de/deals/395-tagesgeldaktion-suresse-direktbank-fur-bestandskunden-fur-3-monate-2896812?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=395-tagesgeldaktion-suresse-direktbank-fur-bestandskunden-fur-3-monate-2896812",
+"cat":"geldanlage",
+"src":"mydealz Finanzen",
+"merchant":"Suresse Direkt Bank",
+"desc":"Habe heute eine Mail bekommen, dass es wohl eine Tagesgeldaktion für Bestandeskunden bei der Suresse Direktbank gibt. 3,95% für 3 Monate (Januar bis März 2027) Im Einzahlungszeitraum (9. bis 30. Dezember) …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":"2026-12-30",
+"pub":"2026-12-16T23:55+01:00",
+"seen":"2026-12-17T02:27+01:00",
+"tags":[
+"Personalisiert"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"648ca7550ccd",
+"title":"[itch.io] Wash the Pirate's Gold kostenlos – Open-World-Piraten- und Wirtschaftssimulation (100 % Rabatt)",
+"link":"https://www.mydealz.de/deals/itchio-wash-the-pirates-gold-kostenlos-open-world-piraten-und-wirtschaftssimulation-100-rabatt-2896804?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=itchio-wash-the-pirates-gold-kostenlos-open-world-piraten-und-wirtschaftssimulation-100-rabatt-2896804",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"itch.io",
+"desc":"Bei itch.io könnt ihr euch bis zum 31.12.2026 die Piraten- und Wirtschaftssimulation Wash the Pirate's Gold kostenlos sichern. Der regulär angegebene Preis beträgt 4,99 US-Dollar. Ihr schuldet einem …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":"2026-12-31",
+"pub":"2026-12-16T22:48+01:00",
+"seen":"2026-12-17T02:27+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"c661bd3522fe",
 "title":"Personalisiert 3,95% Zinsen Suresse Bank",
@@ -2856,25 +2972,6 @@
 "evergreen":false
 },
 {
-"id":"490b8ae4353a",
-"title":"[Snapfrog] AIarty Image Matting V2.0 Vollversion gratis (statt 45 €) – KI-Hintergrundentfernung (Windows/Mac)",
-"link":"https://www.mydealz.de/deals/snapfrog-x-windowsmac-aiarty-image-matting-v20-vollversion-gratis-statt-45-eur-ki-hintergrundentfernung-2895199?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=snapfrog-x-windowsmac-aiarty-image-matting-v20-vollversion-gratis-statt-45-eur-ki-hintergrundentfernung-2895199",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":null,
-"desc":"Aiarty Image Matting V2.0 gratis (UVP 45 €) im Snapfrog Software-Adventskalender Am 14. Dezember gibt es im Software-Adventskalender von Snapfrog die Vollversion von Aiarty Image Matting V2.0 kostenlos. Die …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":"2026-12-16",
-"pub":"2026-12-14T11:12+01:00",
-"seen":"2026-12-14T11:34+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"da847a2694ef",
 "title":"[Havelberg] Prignitz-Museum am Dom am 26.12. gratis statt 6 € | 10–17 Uhr",
 "link":"https://www.mydealz.de/deals/havelberg-prignitz-museum-am-dom-am-2612-gratis-statt-6-eur-10-17-uhr-2895198?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=havelberg-prignitz-museum-am-dom-am-2612-gratis-statt-6-eur-10-17-uhr-2895198",
@@ -5366,25 +5463,6 @@
 "evergreen":false
 },
 {
-"id":"c44555096819",
-"title":"Proben von Sebamed gratis anfordern!",
-"link":"https://www.dealdoktor.de/user-deals/proben-von-sebamed-gratis-anfordern/",
-"cat":"gratis",
-"src":"DealDoktor Gratis",
-"merchant":null,
-"desc":"Über das Kontaktformular könnt ihr bei Sebamed kostenlose Proben der Hautpflegeserie anfordern. Dazu müßt ihr einige Fragen zu Eurer Haut beantworten – damit die richtigen Proben auch bei Euch ankommen. Nur so …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-11T18:29+01:00",
-"seen":"2026-12-11T18:54+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"06d82ea49cf1",
 "title":"Stromtarif 28,34 Ct./kWh. 12,25 €/Monat. Auch 26,76Ct./kWh möglich.",
 "link":"https://www.mydealz.de/deals/stromtarif-2834-ctkwh-1225-eurmonat-24-monate-2893720?utm_source=rss&utm_medium=rss&utm_campaign=group-stromtarif&utm_content=stromtarif-2834-ctkwh-1225-eurmonat-24-monate-2893720",
@@ -5851,27 +5929,6 @@
 "pub":"2026-12-10T18:39+01:00",
 "seen":"2026-12-10T18:58+01:00",
 "tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"823b6874829f",
-"title":"[Klarna App] 4-faches Cashback + 1,5 % auf sonstige Käufe – nur am 17. Dezember (Registrierung bis 16.12.)",
-"link":"https://www.mydealz.de/deals/klarna-app-4-faches-cashback-15-auf-sonstige-kaufe-nur-am-17-dezember-registrierung-bis-1612-2893057?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=klarna-app-4-faches-cashback-15-auf-sonstige-kaufe-nur-am-17-dezember-registrierung-bis-1612-2893057",
-"cat":"versicherung",
-"src":"mydealz Finanzen",
-"merchant":"Klarna",
-"desc":"Am 17. Dezember schaltet Klarna für alle registrierten Nutzer die Cashback-Konditionen der Max-Mitgliedschaft frei – komplett ohne bestehende Mitgliedschaft oder Abo. Die Vorteile am 17.12. im Überblick …",
-"badge":null,
-"value":0.0,
-"start":null,
-"end":"2026-12-16",
-"pub":"2026-12-10T17:55+01:00",
-"seen":"2026-12-10T18:58+01:00",
-"tags":[
-"App"
-],
 "hot":null,
 "curated":false,
 "evergreen":false
@@ -7428,27 +7485,6 @@
 ],
 "hot":null,
 "curated":false,
-"evergreen":false
-},
-{
-"id":"9ec8ea158086k",
-"title":"Berliner Volksbank Girokonto blauorange: 300 € Prämie für Neukunden",
-"link":"https://www.konto.org/news/33601-die-besten-neukundenaktionen-fuer-girokonten-im-dezember/",
-"cat":"bank",
-"src":"konto.org",
-"merchant":"Berliner Volksbank",
-"desc":"Höchste Girokonto-Prämie in der Dezember-Übersicht. Bedingungen wie Geldeingänge vor dem Antrag auf der Bankseite prüfen.",
-"badge":"300 €",
-"value":300,
-"start":null,
-"end":"2026-12-16",
-"pub":"2026-12-08T08:00+01:00",
-"seen":"2026-12-08T08:00+01:00",
-"tags":[
-"Neukunden"
-],
-"hot":null,
-"curated":true,
 "evergreen":false
 },
 {
