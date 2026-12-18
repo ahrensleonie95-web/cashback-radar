@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T02:28+01:00",
+"updated":"2026-12-18T06:07+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -24,7 +24,7 @@
 {
 "name":"mydealz Handy und Internet",
 "ok":true,
-"count":15
+"count":16
 },
 {
 "name":"DealDoktor Gratis",
@@ -39,7 +39,7 @@
 {
 "name":"DealDoktor Lebensmittel",
 "ok":true,
-"count":1
+"count":0
 },
 {
 "name":"DealDoktor Drogerie",
@@ -47,8 +47,148 @@
 "count":0
 }
 ],
-"count":579,
+"count":584,
 "deals":[
+{
+"id":"b2b777be5fb2",
+"title":"enercity FixStrom 12: 250 € Sofortbonus + 60€ Cashback | z. B. 43,17 €/Monat (eff. 25,90 Cent/kWh) bei 2.000 kWh in 88046",
+"link":"https://www.mydealz.de/deals/enercity-fixstrom-12-250-eur-sofortbonus-z-b-4817-eurmonat-eff-2890-centkwh-bei-2000-kwh-in-88046-auch-250eur-bei-gas-moglich-2897516?utm_source=rss&utm_medium=rss&utm_campaign=group-stromtarif&utm_content=enercity-fixstrom-12-250-eur-sofortbonus-z-b-4817-eurmonat-eff-2890-centkwh-bei-2000-kwh-in-88046-auch-250eur-bei-gas-moglich-2897516",
+"cat":"energie",
+"src":"mydealz Strom",
+"merchant":"Enercity",
+"desc":"Hohoho! Bei enercity gibt es aktuell den FixStrom 12 Tarif als Christmas-Deal mit 250 € Aktionsbonus (Code \"christmas\" wird automatisch berücksichtigt / einmalig nach Belieferungsstart). Je nach PLZ und …",
+"badge":"250 €",
+"value":250.0,
+"start":null,
+"end":null,
+"pub":"2026-12-18T06:00+01:00",
+"seen":"2026-12-18T06:07+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"126f0570f9d2",
+"title":"Samsung S26 mit Gewinn im Tarif 646,70€",
+"link":"https://www.mydealz.de/deals/samsung-s26-2499eur-mtl-1eur-zz-24m-2897501?utm_source=rss&utm_medium=rss&utm_campaign=group-telefon-internet&utm_content=samsung-s26-2499eur-mtl-1eur-zz-24m-2897501",
+"cat":"mobilfunk",
+"src":"mydealz Handy und Internet",
+"merchant":"Media Markt Tarifwelt",
+"desc":"Mein erster Post, ich bitte um Gnade Hab solche Deals paar mal gesehen. Diese sind wieder verschwunden. Hab einen grad gesehen den ich aus der Vergangenheit aus der App kannte. Die Infos: Samsung Galaxy s26 …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-18T05:59+01:00",
+"seen":"2026-12-18T06:07+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"553e8abdd957",
+"title":"Bitte löschen",
+"link":"https://www.mydealz.de/deals/yankee-candle-collectors-edition-baum-adventskalender-2026-2897515?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=yankee-candle-collectors-edition-baum-adventskalender-2026-2897515",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"Amazon",
+"desc":"Bitte löschen",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-18T04:27+01:00",
+"seen":"2026-12-18T06:07+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"7c4b2593a97f",
+"title":"Denoise Projects 4 Professional – kostenlose Vollversion",
+"link":"https://www.mydealz.de/deals/denoise-projects-4-professional-kostenlose-vollversion-2897512?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=denoise-projects-4-professional-kostenlose-vollversion-2897512",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"COMPUTER BILD",
+"desc":"Im COMPUTER BILD-Adventskalender gibt es die Vollversion von „Denoise Projects 4 Professional“ kostenlos. Hersteller Franzis verkauft sie aktuell für 20 €, die UVP liegt bei 99 €. Die Software entfernt …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-18T04:12+01:00",
+"seen":"2026-12-18T06:07+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"3490afd7f6d2",
+"title":"Ashampoo Burning Studio 27 – kostenlose Vollversion (Windows)",
+"link":"https://www.mydealz.de/deals/ashampoo-burning-studio-27-kostenlose-vollversion-windows-2897511?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=ashampoo-burning-studio-27-kostenlose-vollversion-windows-2897511",
+"cat":"drogerie",
+"src":"mydealz Freebies",
+"merchant":"CHIP",
+"desc":"Preisvergleich: idealo 10,44 € // 20,00 € (Hersteller, Dauerlizenz; UVP 50 €) Text: CHIP verschenkt im Adventskalender die Vollversion von Ashampoo Burning Studio 27. Die Vollversion kostet beim Hersteller …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-18T04:00+01:00",
+"seen":"2026-12-18T06:07+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"0ad58b2cafd4",
+"title":"[MeinVodafone] -5 € Cashback für Deine Wunsch-App",
+"link":"https://www.mydealz.de/gutscheine/meinvodafone-5-eur-cashback-fur-deine-wunsch-app-2897510?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=meinvodafone-5-eur-cashback-fur-deine-wunsch-app-2897510",
+"cat":"mobilfunk",
+"src":"mydealz Finanzen",
+"merchant":null,
+"desc":"Du hast eine App auf Deiner Wunschliste? Dann sicher Dir jetzt bis zu 5 € Cashback. Das kannst Du dann im Apple App Store oder Google Play Store nutzen. Stell auf Zahl einfach per Handy-Rechnung um. Und zahl …",
+"badge":"5 €",
+"value":5.0,
+"start":null,
+"end":null,
+"pub":"2026-12-18T03:52+01:00",
+"seen":"2026-12-18T06:07+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"176e3e782747",
+"title":"tellows Anrufschutz für iOS & Android (Jahreslizenz) Neukunden und ausgewählte Bestandskunden ohne Abo.",
+"link":"https://www.mydealz.de/deals/tellows-anrufschutz-fur-ios-android-jahreslizenz-2897499?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=tellows-anrufschutz-fur-ios-android-jahreslizenz-2897499",
+"cat":"bank",
+"src":"mydealz Freebies",
+"merchant":"Google Play",
+"desc":"Deallink führt zur Android Version. Preisvergleich: 9,99 € (App Store, Android Play Store „tellows Pro Schutz 1 Jahr“) Die tellows Anrufschutz-App für iOS und Android identifiziert unbekannte Anrufe und …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-18T02:35+01:00",
+"seen":"2026-12-18T06:07+01:00",
+"tags":[
+"Neukunden",
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"72c3ad4688bf",
 "title":"[ Globus App Adventskalender ] 1 Rolle Geschenkpapier mit Weihnachtsmotiv (2 Meter) gratis",
@@ -5430,46 +5570,6 @@
 "start":"2026-10-12",
 "end":null,
 "pub":"2026-12-13T10:00+01:00",
-"seen":"2026-12-13T10:58+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"e3462e610fbb",
-"title":"Panzer Spiele: Phantom-Kolonne Vollversion gratis für iPhone und iPad (App Store)",
-"link":"https://www.mydealz.de/deals/panzer-spiele-phantom-kolonne-vollversion-gratis-fur-iphone-und-ipad-app-store-2894536?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=panzer-spiele-phantom-kolonne-vollversion-gratis-fur-iphone-und-ipad-app-store-2894536",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"App Store",
-"desc":"Ein Panzer-Shooter mit Online-Koop für iPhone und iPad. Zum Start gibt es die Vollversion eine Woche lang gratis, bis zum 20. Dezember. DAS SPIEL Ein Daumen zum Fahren, ein Daumen zum Zielen: Du führst ein …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":"2026-12-20",
-"pub":"2026-12-13T09:58+01:00",
-"seen":"2026-12-13T10:58+01:00",
-"tags":[
-"App"
-],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"8b98eefbd7d5",
-"title":"Kostenlose Online Kurse an der Harvard University | viele Themen | Zertifizierung gegen Aufpreis",
-"link":"https://www.mydealz.de/deals/kostenlose-online-kurse-an-der-harvard-university-viele-themen-zertifizierung-gegen-aufpreis-2662613?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=kostenlose-online-kurse-an-der-harvard-university-viele-themen-zertifizierung-gegen-aufpreis-2662613",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":null,
-"desc":"Hallo zusammen, die Weihnachtszeit steht schon bald vor der Tür und sicherlich haben viele von euch noch ein paar Tage Urlaub über, die genommen werden „müssen“. Für diese Zeit hab ich eine sinnvolle …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-13T08:49+01:00",
 "seen":"2026-12-13T10:58+01:00",
 "tags":[],
 "hot":null,
