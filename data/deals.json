@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17T21:59+01:00",
+"updated":"2026-12-18T02:28+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -47,8 +47,69 @@
 "count":0
 }
 ],
-"count":578,
+"count":579,
 "deals":[
+{
+"id":"72c3ad4688bf",
+"title":"[ Globus App Adventskalender ] 1 Rolle Geschenkpapier mit Weihnachtsmotiv (2 Meter) gratis",
+"link":"https://www.mydealz.de/deals/globus-app-adventskalender-1-rolle-geschenkpapier-mit-weihnachtsmotiv-2-meter-gratis-gultig-von-2897488?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=globus-app-adventskalender-1-rolle-geschenkpapier-mit-weihnachtsmotiv-2-meter-gratis-gultig-von-2897488",
+"cat":"lebensmittel",
+"src":"mydealz Freebies",
+"merchant":"GLOBUS",
+"desc":"Heute gibt es im Globus App Adventskalender Türchen 18: 1 Rolle Geschenkpapier mit Weihnachtsmotiv (2 Meter) gratis",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-18T00:38+01:00",
+"seen":"2026-12-18T02:28+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"b5df7a0c2a28",
+"title":"[ McDonalds Adventskalender ] Tür 18 - McSundae oder McToast/Mini Pancakes nach Wahl gratis (personalisiert)",
+"link":"https://www.mydealz.de/deals/mcdonalds-adventskalender-tur-18-mcsundaemctoastmini-pancakes-nach-wahl-gratis-2897462?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=mcdonalds-adventskalender-tur-18-mcsundaemctoastmini-pancakes-nach-wahl-gratis-2897462",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":null,
+"desc":"Hinter dem heutigen Türchen 18 verbirgt sich einer der folgenden Gewinne: 1 McSundae® nach Wahl gratis bei mobiler Bestellung McToast® oder 6 Mini Pancakes bei mobiler Bestellung gratis Wie immer schnell sein …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-18T00:00+01:00",
+"seen":"2026-12-18T02:28+01:00",
+"tags":[
+"Personalisiert"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"2a97b151b62f",
+"title":"(Sparhandy)O2, Vodafone unlimited Tarif Samsung Galaxy S26 Ultra /Galaxy Z Fold8, Samsung Mini-Led Smart-TV (2026) in 43 Zoll/65 Zoll gratis",
+"link":"https://www.mydealz.de/deals/sparhandy-o2-vodafone-unlimited-tarif-samsung-galaxy-s26-ultra-galaxy-z-fold8-samsung-mini-led-smart-tv-2026-in-65-zoll-gratis-2897452?utm_source=rss&utm_medium=rss&utm_campaign=group-telefon-internet&utm_content=sparhandy-o2-vodafone-unlimited-tarif-samsung-galaxy-s26-ultra-galaxy-z-fold8-samsung-mini-led-smart-tv-2026-in-65-zoll-gratis-2897452",
+"cat":"mobilfunk",
+"src":"mydealz Handy und Internet",
+"merchant":"Sparhandy",
+"desc":"Bei Sparhandy läuft aktuell eine Samsung-Bundle-Aktion: Beim Kauf eines Galaxy S26 Ultra , Galaxy Z Fold8 oder Galaxy Z Fold8 Ultra mit Vertrag gibt es nach Registrierung einen Samsung Mini LED M70H 4K …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-17T23:22+01:00",
+"seen":"2026-12-18T02:28+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"7d5a6cc37e0c",
 "title":"[SHiFT] 5x Goldene Schlüssel für Borderlands, 1, 2, 3, 4. Pre-Sequel (Sammelcodes) | Kostenlos | PC, XBox, PlayStation, Epic, Steam",
@@ -380,14 +441,14 @@
 },
 {
 "id":"330cd9b0baec",
-"title":"Web.cent Vodafone Prepaid CallYa plus 65 euro Guthaben + 15 GB Dauerhaft WEB.DE FreeMail 30 € Cashback/WEB.DE Premium 40 € Cashback",
+"title":"Web.cent Vodafone Prepaid CallYa plus 25 euro Guthaben + 15 GB Dauerhaft WEB.DE FreeMail 30 € Cashback/WEB.DE Premium 40 € Cashback",
 "link":"https://www.mydealz.de/deals/webcent-vodafone-callya-plus-65-euro-guthaben-webde-freemail-30-eur-cashbackwebde-premium-40-eur-cashback-2897280?utm_source=rss&utm_medium=rss&utm_campaign=group-telefon-internet&utm_content=webcent-vodafone-callya-plus-65-euro-guthaben-webde-freemail-30-eur-cashbackwebde-premium-40-eur-cashback-2897280",
 "cat":"mobilfunk",
 "src":"mydealz Handy und Internet",
 "merchant":"WEB.DE",
 "desc":"CallYa Allnet Flats mit 15 GB Datenvolumen extra CallYa Allnet Flat M für nur 14,99 € / 28 Tage 65 GB (statt 50 GB) Datenvolumen¹ Highspeed-Internet – bis zu 300 Mbit/s Telefon- und SMS-Flat innerhalb …",
-"badge":"65 €",
-"value":65.0,
+"badge":"40 €",
+"value":40.0,
 "start":null,
 "end":null,
 "pub":"2026-12-17T17:37+01:00",
@@ -4008,25 +4069,6 @@
 "evergreen":false
 },
 {
-"id":"fd85bf4bcf74",
-"title":"[BERLIN] Gratis Glühwein (auch alkoholfrei) oder Tee bei YOOX × STROM Café (Berlin) bis 17.12.2026 einzulösen",
-"link":"https://www.mydealz.de/deals/gratis-gluhwein-auch-alkoholfrei-oder-tee-bei-yoox-strom-cafe-berlin-bis-17122026-einzulosen-2895361?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=gratis-gluhwein-auch-alkoholfrei-oder-tee-bei-yoox-strom-cafe-berlin-bis-17122026-einzulosen-2895361",
-"cat":"energie",
-"src":"mydealz Freebies",
-"merchant":null,
-"desc":"Einfach auf der Aktionsseite ( berlin.yooxevents.com ) das Formular ausfüllen, den QR-Code per E-Mail abholen und bis zum 17.12. an der Theke vorzeigen. Wo: STROM Café, Saarbrücker Str. 36, 10405 Berlin …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":"2026-12-17",
-"pub":"2026-12-14T14:58+01:00",
-"seen":"2026-12-14T15:23+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"31b5f1f11a8f",
 "title":"Freenet Telekom Magenta Young Allnet/SMS Flat 100GB 5G 300Mbit/s, Schweiz Roaming, Hotspot Flat für eff. 0,78€/Monat durch 500€ Bonus",
 "link":"https://www.mydealz.de/deals/freenet-telekom-magenta-young-allnetsms-flat-100gb-5g-300mbits-ch-roaming-fur-eff-078eurmonat-durch-500eur-bonus-2895351?utm_source=rss&utm_medium=rss&utm_campaign=group-telefon-internet&utm_content=freenet-telekom-magenta-young-allnetsms-flat-100gb-5g-300mbits-ch-roaming-fur-eff-078eurmonat-durch-500eur-bonus-2895351",
@@ -5428,25 +5470,6 @@
 "start":null,
 "end":null,
 "pub":"2026-12-13T08:49+01:00",
-"seen":"2026-12-13T10:58+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"820c4dde7ff5",
-"title":"(Amazon Kindle) Morde an Ostfrieslands Küste - Tod im Auricher Zwielicht | Küstenkrimi | abgeschlossener Fall | eBook | 4,3*>1700 Bew.",
-"link":"https://www.mydealz.de/deals/amazon-kindle-morde-an-ostfrieslands-kuste-tod-im-auricher-zwielicht-kustenkrimi-abgeschlossener-fall-ebook-431700-bew-2894495?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=amazon-kindle-morde-an-ostfrieslands-kuste-tod-im-auricher-zwielicht-kustenkrimi-abgeschlossener-fall-ebook-431700-bew-2894495",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"Amazon",
-"desc":"Hallo, bei Amazon bekommt Ihr derzeit Morde an Ostfrieslands Küste - Tod im Auricher Zwielicht: Ein Küstenkrimi (Ermittlungen an der Küste 1) gratis als eBook. Als Alexandra Grafe auf einen alten ungelösten …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-13T08:32+01:00",
 "seen":"2026-12-13T10:58+01:00",
 "tags":[],
 "hot":null,
