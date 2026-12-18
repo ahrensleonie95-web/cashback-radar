@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18T17:57+01:00",
+"updated":"2026-12-18T21:58+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -39,7 +39,7 @@
 {
 "name":"DealDoktor Lebensmittel",
 "ok":true,
-"count":2
+"count":3
 },
 {
 "name":"DealDoktor Drogerie",
@@ -47,11 +47,70 @@
 "count":1
 }
 ],
-"count":602,
+"count":603,
 "deals":[
 {
+"id":"74e1612035a6",
+"title":"Geld für 1x Express-Reis ODER Street Food zurück erhalten",
+"link":"https://www.dealdoktor.de/user-deals/geld-fuer-1x-express-reis-oder-street-food-zurueck-erhalten/",
+"cat":"lebensmittel",
+"src":"DealDoktor Lebensmittel",
+"merchant":null,
+"desc":"Vom 14.12.26 bis 07.03.27 könnt ihr aktuell 1 x pro Person ein Uncle Ben's Express oder Street Style Produkt gratis testen. Tägliches Teilnahmelimit: 1.000 Zeilnamen Insgesamt: 84.000 Teilnahmen Das Limit wird …",
+"badge":null,
+"value":0.0,
+"start":"2026-12-14",
+"end":"2027-03-07",
+"pub":"2026-12-18T21:07+01:00",
+"seen":"2026-12-18T21:58+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"b962c86d4e25",
+"title":"[Lokal Berlin] GRATIS Roboter programmieren & KI entdecken – Familien-Mitmachworkshop im Futurium am 20.12. & 27.12. – ohne Anmeldung",
+"link":"https://www.mydealz.de/deals/lokal-berlin-gratis-roboter-programmieren-ki-entdecken-familien-mitmachworkshop-im-futurium-am-2012-2712-ohne-anmeldung-2897975?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=lokal-berlin-gratis-roboter-programmieren-ki-entdecken-familien-mitmachworkshop-im-futurium-am-2012-2712-ohne-anmeldung-2897975",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":null,
+"desc":"Hallo ihr Lieben Ich habe wieder eine schöne kostenlose Ausflugsidee für Familien mit Kindern entdeckt – diesmal für kleine und große Technikfans! Im Futurium in Berlin könnt ihr gemeinsam die spannende Welt …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-18T19:05+01:00",
+"seen":"2026-12-18T21:58+01:00",
+"tags":[
+"Lokal"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"8b18d75f93f0",
+"title":"[Steam] HITMAN World of Assassination – The Undying Pack (DLC) kostenlos und dauerhaft behalten | statt 4,99",
+"link":"https://www.mydealz.de/deals/steam-hitman-world-of-assassination-the-undying-pack-dlc-kostenlos-und-dauerhaft-behalten-statt-499-2897974?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=steam-hitman-world-of-assassination-the-undying-pack-dlc-kostenlos-und-dauerhaft-behalten-statt-499-2897974",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"Steam",
+"desc":"Aktuell verschenkt Steam das DLC HITMAN World of Assassination – The Undying Pack mit dem Schauspieler Sean Bean. Bis zum 19.12.2026 um 19 Uhr könnt ihr euch die Erweiterung kostenlos und dauerhaft sichern. …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":"2026-12-19",
+"pub":"2026-12-18T19:05+01:00",
+"seen":"2026-12-18T21:58+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
 "id":"959c26d1030a",
-"title":"Vampire Party (von den Vamire Survivors leuten) - Free to Keep",
+"title":"Steam - Vampire Party (von den Vamire Survivors leuten) - Kostenlos / Free to Keep",
 "link":"https://www.mydealz.de/deals/vampire-party-von-den-vamire-survivors-leuten-free-to-keep-2897946?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=vampire-party-von-den-vamire-survivors-leuten-free-to-keep-2897946",
 "cat":"gratis",
 "src":"mydealz Freebies",
@@ -184,7 +243,7 @@
 },
 {
 "id":"caf64308ae59",
-"title":"Gratis-Skin für Tomb Raider Legacy of Atlantis: Holt euch jetzt Lara Crofts mediterranen Neoprenanzug",
+"title":"Gratis-Skin für Tomb Raider Legacy of Atlantis: Holt euch jetzt Lara Crofts mediterranen Neoprenanzug Kostenlos (außer Daten)",
 "link":"https://www.mydealz.de/deals/gratis-skin-fur-tomb-raider-legacy-of-atlantis-holt-euch-jetzt-lara-crofts-mediterranen-neoprenanzug-2897907?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=gratis-skin-fur-tomb-raider-legacy-of-atlantis-holt-euch-jetzt-lara-crofts-mediterranen-neoprenanzug-2897907",
 "cat":"gratis",
 "src":"mydealz Freebies",
@@ -1097,7 +1156,7 @@
 },
 {
 "id":"b2b777be5fb2",
-"title":"enercity FixStrom 12: 250 € Sofortbonus + 60€ Cashback | z. B. 43,17 €/Monat (eff. 25,90 Cent/kWh) bei 2.000 kWh in 88046",
+"title":"enercity FixStrom 12: 250 € Sofortbonus | z. B. 48,17 €/Monat (eff. 28,90 Cent/kWh) bei 2.000 kWh in 88046",
 "link":"https://www.mydealz.de/deals/enercity-fixstrom-12-250-eur-sofortbonus-z-b-4817-eurmonat-eff-2890-centkwh-bei-2000-kwh-in-88046-auch-250eur-bei-gas-moglich-2897516?utm_source=rss&utm_medium=rss&utm_campaign=group-stromtarif&utm_content=enercity-fixstrom-12-250-eur-sofortbonus-z-b-4817-eurmonat-eff-2890-centkwh-bei-2000-kwh-in-88046-auch-250eur-bei-gas-moglich-2897516",
 "cat":"energie",
 "src":"mydealz Strom",
@@ -5265,46 +5324,6 @@
 "start":null,
 "end":null,
 "pub":"2026-12-14T14:35+01:00",
-"seen":"2026-12-14T15:23+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"e28fa5a44baa",
-"title":"Aktuelle Games & Apps gratis für IOS/Mac (14.12)",
-"link":"https://www.mydealz.de/deals/aktuelle-games-apps-gratis-fur-ios-1412-2895340?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=aktuelle-games-apps-gratis-fur-ios-1412-2895340",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"App Store",
-"desc":"Prism Duel: Monster Card Game https://apps.apple.com/de/app/prism-duel/id6834755723?l=en-GB Taktisches Kartenspiel mit Pixel-Art-Monstern in einer isometrischen Arena, Deckbau, verschiedenen Rivalen und ohne …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-14T14:25+01:00",
-"seen":"2026-12-14T15:23+01:00",
-"tags":[
-"App"
-],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"c4ce4525e404",
-"title":"[Amazon Kindle, Thalia, ebook.de, Apple, Google Play] Die perfekte Frau - Psychothriller, gratis ebook & Hörbuch, 4,2*, >12.000 Bewertungen",
-"link":"https://www.mydealz.de/deals/amazon-kindle-thalia-ebookde-apple-google-play-die-perfekte-frau-psychothriller-gratis-ebook-horbuch-42-12000-bewertungen-2895331?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=amazon-kindle-thalia-ebookde-apple-google-play-die-perfekte-frau-psychothriller-gratis-ebook-horbuch-42-12000-bewertungen-2895331",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"Amazon",
-"desc":"Bei Amazon, Thalia, ebook.de, Apple und Google Play gibt es aktuell einen kostenlosen, spannenden Psychothriller als Hörbuch und als eBook: \"Die perfekte Frau\" von Blake Pierce . Es handelt sich um einen …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-14T14:09+01:00",
 "seen":"2026-12-14T15:23+01:00",
 "tags":[],
 "hot":null,
