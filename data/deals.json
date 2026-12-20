@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-19T21:54+01:00",
+"updated":"2026-12-20T02:22+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -24,7 +24,7 @@
 {
 "name":"mydealz Handy und Internet",
 "ok":true,
-"count":16
+"count":17
 },
 {
 "name":"DealDoktor Gratis",
@@ -49,6 +49,63 @@
 ],
 "count":622,
 "deals":[
+{
+"id":"a990e53739ae",
+"title":"DealDoktor Adventskalender – Türchen 20: Apple iPhone 16",
+"link":"https://www.dealdoktor.de/adventskalender-tuerchen-20/",
+"cat":"mobilfunk",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Leute, wir haben bereits den 4. Advent! Die letzte Kerze brennt, Heiligabend ist zum Greifen nah, und hinter Türchen Nummer 20 wartet ein richtig großer Gewinn auf euch. Heute verlosen wir ein Apple iPhone 16 …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-20T00:01+01:00",
+"seen":"2026-12-20T02:22+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"f4cec8226446",
+"title":"Telekom Netz: Motorola Moto G87 256GB & Waipu Comfort & Freenet Allnet/SMS Flat 50GB 5G 23,99€/Monat & 1€, 260€ Bonus",
+"link":"https://www.mydealz.de/deals/telekom-netz-motorola-moto-g87-256gb-waipu-comfort-freenet-allnetsms-flat-50gb-5g-2399eurmonat-1eur-260eur-bonus-2898672?utm_source=rss&utm_medium=rss&utm_campaign=group-telefon-internet&utm_content=telekom-netz-motorola-moto-g87-256gb-waipu-comfort-freenet-allnetsms-flat-50gb-5g-2399eurmonat-1eur-260eur-bonus-2898672",
+"cat":"mobilfunk",
+"src":"mydealz Handy und Internet",
+"merchant":"Handyhelden.de",
+"desc":"Tarif: Telekom Allnet 50GB Allnet Flat SMS Flat 50GB 5G bis 50Mbit/s 110€ Wechselbonus bei Rufnummermitnahme Kosten: + 24*23,99€ + 1€ Zuzahlung + 19,99€ Anschlussgebühr - 150€ Handyhelden Cashback - 110€ …",
+"badge":"260 €",
+"value":260.0,
+"start":null,
+"end":null,
+"pub":"2026-12-19T23:57+01:00",
+"seen":"2026-12-20T02:22+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"e3cacb046cd1",
+"title":"Telekom Netz: Google Pixel 11 256GB & 50€ Cashback & Waipu Comfort & Freenet Allnet/SMS Flat 50GB 5G 29,99€/Monat & 120€, 150€ Wechselbonus",
+"link":"https://www.mydealz.de/deals/telekom-netz-google-pixel-11-256gb-50eur-cashback-waipu-comfort-freenet-allnetsms-flat-50gb-5g-2999eurmonat-120eur-150eur-wechselbonus-2898669?utm_source=rss&utm_medium=rss&utm_campaign=group-telefon-internet&utm_content=telekom-netz-google-pixel-11-256gb-50eur-cashback-waipu-comfort-freenet-allnetsms-flat-50gb-5g-2999eurmonat-120eur-150eur-wechselbonus-2898669",
+"cat":"mobilfunk",
+"src":"mydealz Handy und Internet",
+"merchant":"Gomibo.de",
+"desc":"Tarif: Telekom Allnet 50GB Allnet Flat SMS Flat 50GB 5G bis 50Mbit/s 150€ Wechselbonus bei Rufnummermitnahme Kosten: + 24*29,99€ + 120€ Zuzahlung + 4,95€ Versand - 50€ Gomibo Cashback - 150€ Wechselbonus = …",
+"badge":"150 €",
+"value":150.0,
+"start":null,
+"end":null,
+"pub":"2026-12-19T23:51+01:00",
+"seen":"2026-12-20T02:22+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"01fd99f3e19d",
 "title":"(Amazon Kindle, Apple, Thalia) Weihnachtsgans und Krippenmord: Hauptkommissar Hirschberg | Kurzer Bayern-Krimi | eBook | 4,2*>1020 Bew.",
@@ -1471,25 +1528,6 @@
 "evergreen":false
 },
 {
-"id":"8b18d75f93f0",
-"title":"[Steam] HITMAN World of Assassination – The Undying Pack (DLC) kostenlos und dauerhaft behalten | statt 4,99",
-"link":"https://www.mydealz.de/deals/steam-hitman-world-of-assassination-the-undying-pack-dlc-kostenlos-und-dauerhaft-behalten-statt-499-2897974?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=steam-hitman-world-of-assassination-the-undying-pack-dlc-kostenlos-und-dauerhaft-behalten-statt-499-2897974",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"Steam",
-"desc":"Aktuell verschenkt Steam das DLC HITMAN World of Assassination – The Undying Pack mit dem Schauspieler Sean Bean. Bis zum 19.12.2026 um 19 Uhr könnt ihr euch die Erweiterung kostenlos und dauerhaft sichern. …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":"2026-12-19",
-"pub":"2026-12-18T19:05+01:00",
-"seen":"2026-12-18T21:58+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"959c26d1030a",
 "title":"Steam - Vampire Party (von den Vamire Survivors leuten) - Kostenlos / Free to Keep (Poy Poy artig)",
 "link":"https://www.mydealz.de/deals/vampire-party-von-den-vamire-survivors-leuten-free-to-keep-2897946?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=vampire-party-von-den-vamire-survivors-leuten-free-to-keep-2897946",
@@ -1692,25 +1730,6 @@
 "start":null,
 "end":null,
 "pub":"2026-12-18T16:41+01:00",
-"seen":"2026-12-18T17:57+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"c4b1af362341",
-"title":"[Epic Games Store] kostenlos PlateUp! (18.12.2026 - 19.12.2026)",
-"link":"https://www.mydealz.de/deals/epic-games-store-kostenlos-plateup-18122026-19122026-2897881?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=epic-games-store-kostenlos-plateup-18122026-19122026-2897881",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"Epic Games",
-"desc":"Huhu, das nächste kostenlose Spiel im Epic Games Store (PC) ist bekannt. Ab dem 18.12.2026 ist das Spiel bis zum 19.12.2026 kostenlos verfügbar und kann in diesem Zeitraum dauerhaft deiner Bibliothek …",
-"badge":"Gratis",
-"value":0.0,
-"start":"2026-12-18",
-"end":"2026-12-19",
-"pub":"2026-12-18T16:02+01:00",
 "seen":"2026-12-18T17:57+01:00",
 "tags":[],
 "hot":null,
@@ -6936,29 +6955,6 @@
 "evergreen":false
 },
 {
-"id":"9dbb73adb1db",
-"title":"Magenta Moments Telekom Thermobecher Weihnachten 2026 [Gratis] ggf personalisiert > Magenta App (Lokal im Shop abholbar)",
-"link":"https://www.mydealz.de/deals/mmagenta-moments-telekom-thermobecher-weihnachten-2026-gratis-ggf-personalisiert-lokal-im-shop-abholbar-2893618?utm_source=rss&utm_medium=rss&utm_campaign=group-telefon-internet&utm_content=mmagenta-moments-telekom-thermobecher-weihnachten-2026-gratis-ggf-personalisiert-lokal-im-shop-abholbar-2893618",
-"cat":"mobilfunk",
-"src":"mydealz Handy und Internet",
-"merchant":null,
-"desc":"(popcorn) (nerd) Exklusiver Thermobecher geschenkt! Magenta Moments schenkt Ihnen einen doppelwandigen Thermobecher Im Telekom Mono-Look Bis zum 19.12.2026 kostenlos im Telekom Shop abholen - nur solange der …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":"2026-12-19",
-"pub":"2026-12-11T15:02+01:00",
-"seen":"2026-12-11T15:07+01:00",
-"tags":[
-"Personalisiert",
-"Lokal",
-"App"
-],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"3a298e5a9042",
 "title":"Telekom Netz: Apple Airtag (2.Gen) & 300€ Bonus & Allnet/SMS Flat 50GB 5G (Freenet), eff. 1,18€/Monat",
 "link":"https://www.mydealz.de/deals/telekom-netz-apple-airtag-2gen-300eur-bonus-allnetsms-flat-50gb-5g-freenet-eff-118eurmonat-2873975?utm_source=rss&utm_medium=rss&utm_campaign=group-telefon-internet&utm_content=telekom-netz-apple-airtag-2gen-300eur-bonus-allnetsms-flat-50gb-5g-freenet-eff-118eurmonat-2873975",
@@ -7130,25 +7126,6 @@
 "tags":[
 "App"
 ],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"8df796becb08",
-"title":"[amoledwatchfaces] Manager / Lumen OLED /Horizon 9 / TRON Dark [Google Playstore - Watchfaces]",
-"link":"https://www.mydealz.de/deals/amoledwatchfaces-manager-lumen-oled-horizon-9-tron-dark-google-playstore-watchfaces-2893273?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=amoledwatchfaces-manager-lumen-oled-horizon-9-tron-dark-google-playstore-watchfaces-2893273",
-"cat":"energie",
-"src":"mydealz Freebies",
-"merchant":"Google Play",
-"desc":"Die Watchfaces \"Manager Watch Face\", \"Lumen OLED: Watch face\", \"Horizon 9: Watch face\" & \"TRON Dark: Watch face\" von amoledwatchfaces™ sind bis zum 19.12. kostenlos. Manager Watch Face Preis: 1,49€ -> free …",
-"badge":null,
-"value":0.0,
-"start":null,
-"end":"2026-12-19",
-"pub":"2026-12-11T05:40+01:00",
-"seen":"2026-12-11T07:02+01:00",
-"tags":[],
 "hot":null,
 "curated":false,
 "evergreen":false
@@ -11040,6 +11017,25 @@
 "end":null,
 "pub":"2026-12-01T15:12+01:00",
 "seen":"2026-12-09T22:30+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"a704b3ae6d0f",
+"title":"[Google Play Store Android] \"Northgard\" Wikinger-Strategiespiel für 2,70€ (statt 8,99€) + 1 Stunde gratis testen",
+"link":"https://www.mydealz.de/deals/google-play-store-android-northgard-wikinger-strategiespiel-fur-270eur-statt-899eur-1-stunde-gratis-testen-2886840?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=google-play-store-android-northgard-wikinger-strategiespiel-fur-270eur-statt-899eur-1-stunde-gratis-testen-2886840",
+"cat":"gratis",
+"src":"mydealz Geld zurück",
+"merchant":"Google Play",
+"desc":"Hallo zusammen, wer Lust auf ein richtig tiefgründiges Wikinger-Strategiespiel auf dem Smartphone oder Tablet hat, bekommt im Google Play Store gerade ein starkes Angebot – inklusive der Möglichkeit, das Ganze …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-01T11:43+01:00",
+"seen":"2026-12-20T02:22+01:00",
 "tags":[],
 "hot":null,
 "curated":false,
