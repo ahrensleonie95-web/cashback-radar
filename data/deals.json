@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-21T02:52+01:00",
+"updated":"2026-12-21T06:22+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -24,7 +24,7 @@
 {
 "name":"mydealz Handy und Internet",
 "ok":true,
-"count":18
+"count":17
 },
 {
 "name":"DealDoktor Gratis",
@@ -50,12 +50,92 @@
 "count":644,
 "deals":[
 {
+"id":"4daed1113e38",
+"title":"[Sammelthread] Epic Games Gratis-DLCs & Extras (0 €) [Update 21.12.2026]",
+"link":"https://www.mydealz.de/deals/sammelthread-epic-games-gratis-dlcs-extras-0-eur-update-21122026-2899262?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=sammelthread-epic-games-gratis-dlcs-extras-0-eur-update-21122026-2899262",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":null,
+"desc":"Ich werde diesen Thread täglich aktuell halten, also erneut reinschauen lohnt sich! Zuletzt aktualisiert: 21.12.2026 - 03:20 Uhr Aktuell gibt es im Epic Games Store wieder kostenlose DLCs, Add-ons & zeitlich …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-21T06:12+01:00",
+"seen":"2026-12-21T06:22+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"1dfaf5070045",
+"title":"McDonalds Adventskalender Gratis Grimace Kugel",
+"link":"https://www.mydealz.de/deals/mcdonalds-adventskalender-gratis-grimace-kugel-2899269?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=mcdonalds-adventskalender-gratis-grimace-kugel-2899269",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"McDonald's",
+"desc":"Heute für jeden App Nutzer bei Mc Donald‘s Gratis ohne Einkauf.",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-21T05:57+01:00",
+"seen":"2026-12-21T06:22+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"5c600801f4a7",
+"title":"Radisson VIP Status OHNE Übernachtung! (Freebie)",
+"link":"https://www.mydealz.de/deals/raddison-vip-status-ohne-ubernachtung-freebie-2899267?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=raddison-vip-status-ohne-ubernachtung-freebie-2899267",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":null,
+"desc":"Hallo zusammen, aktuell könnt ihr euch mit einem kleinen Umweg über Club Avolta den höchsten Status bei Radisson Rewards komplett kostenlos sichern. Das Ganze dauert ungefähr 5 Minuten und ihr benötigt keine …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-21T05:16+01:00",
+"seen":"2026-12-21T06:22+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"3f1902342461",
+"title":"Image Resizer (iOS) - Bildgrößenanpassung - Freebie - App Store",
+"link":"https://www.mydealz.de/deals/image-resizer-ios-bildgrossenanpassung-freebie-app-store-2899261?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=image-resizer-ios-bildgrossenanpassung-freebie-app-store-2899261",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"App Store",
+"desc":"Wer den Umweg über die Vorschau-App vermeiden oder die Größe mehrerer Bilder auf einmal ändern möchte, kann die App „Image Resizer“ aktuell kostenlos statt für 2,99 Euro aus dem App Store herunterladen. „Image …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-21T03:24+01:00",
+"seen":"2026-12-21T06:22+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
 "id":"4655aeed0944",
 "title":"[Lidl Plus] 2 Monate kostenloser Zugang zu Kidjo: über 4.500 Videos, Hörbücher und Spiele für Kinder (3 - 10 Jahre)",
 "link":"https://www.mydealz.de/deals/lidl-plus-2-monate-kostenloser-zugang-zu-kidjo-uber-4500-videos-horbucher-und-spiele-fur-kinder-3-10-jahre-2899251?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=lidl-plus-2-monate-kostenloser-zugang-zu-kidjo-uber-4500-videos-horbucher-und-spiele-fur-kinder-3-10-jahre-2899251",
 "cat":"lebensmittel",
 "src":"mydealz Freebies",
-"merchant":null,
+"merchant":"Lidl",
 "desc":"Aktuell könnt ihr via Lidl Plus 2 Monate alle 3 Kidjo Apps kostenlos nutzen. (y) Normalerweise kostet ein Monat 9,99€. Viel Spaß! :) Schlauer Spaß für deine Kinder mit Kidjo: 3 Apps in einem Abo: mit Cartoons …",
 "badge":"Gratis",
 "value":0.0,
@@ -4833,25 +4913,6 @@
 "evergreen":false
 },
 {
-"id":"f4c462e14a53",
-"title":"CHIP Download-Adventskalender: Operation Center 2025 Premium kostenlos sichern",
-"link":"https://www.dealdoktor.de/user-deals/chip-download-adventskalender-operation-center-2025-premium-kostenlos-sichern/",
-"cat":"gratis",
-"src":"DealDoktor Gratis",
-"merchant":null,
-"desc":"CHIP Download-Adventskalender: Operation Center 2025 Premium kostenlos sichern Im CHIP Download-Adventskalender gibt es wieder eine interessante Vollversion gratis! Diesmal könnt ihr euch das Operation Center …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-17T08:30+01:00",
-"seen":"2026-12-17T10:11+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"6fdc743c425b",
 "title":"Frosted White für Wear OS [WearOS Watchface][Google Play Store]",
 "link":"https://www.mydealz.de/deals/frosted-white-fur-wear-os-wearos-watchfacegoogle-play-store-2896918?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=frosted-white-fur-wear-os-wearos-watchfacegoogle-play-store-2896918",
@@ -4976,25 +5037,6 @@
 "evergreen":false
 },
 {
-"id":"62ff21818c30",
-"title":"[Heise] E-Book Bundle Windows 11 | Praxisbuch, Pannenhilfe, Tipps&Tricks, Schritt für Schritt| Adventskalender",
-"link":"https://www.mydealz.de/deals/heise-e-book-bundle-windows-11-praxisbuch-pannenhilfe-tippstricks-schritt-fur-schritt-adventskalender-2896833?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=heise-e-book-bundle-windows-11-praxisbuch-pannenhilfe-tippstricks-schritt-fur-schritt-adventskalender-2896833",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"heise online",
-"desc":"Im Heise Adventskalender erhaltet ihr heute das E-Book Bundle zu Windows 11 kostenlos als Download. :) Im heise Adventskalender 2026 gibt es Hilfe für Windows 11. Im Windows 11 Buch-Paket sind die vier …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-17T06:13+01:00",
-"seen":"2026-12-17T10:11+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"cb1b7a01ae54",
 "title":"Ashampoo File Renamer – Vollversion kostenlos (Windows)",
 "link":"https://www.mydealz.de/deals/ashampoo-file-renamer-vollversion-kostenlos-windows-2896831?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=ashampoo-file-renamer-vollversion-kostenlos-windows-2896831",
@@ -5007,25 +5049,6 @@
 "start":null,
 "end":null,
 "pub":"2026-12-17T00:59+01:00",
-"seen":"2026-12-17T02:27+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"8c3372de93c7",
-"title":"Operation Center 2025 Premium – Vollversion kostenlos (Dateimanager, Windows 10/11)",
-"link":"https://www.mydealz.de/deals/operation-center-2025-premium-vollversion-kostenlos-dateimanager-windows-1011-2896829?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=operation-center-2025-premium-vollversion-kostenlos-dateimanager-windows-1011-2896829",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"CHIP",
-"desc":"Im CHIP-Adventskalender gibt es die Vollversion von Operation Center 2025 Premium gratis. Das ist ein Dateimanager für Windows 10 und 11 und eine Alternative zum Windows Explorer. Funktionen: Zwei Dateifenster …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-17T00:54+01:00",
 "seen":"2026-12-17T02:27+01:00",
 "tags":[],
 "hot":null,
@@ -5068,25 +5091,6 @@
 "tags":[
 "Personalisiert"
 ],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"648ca7550ccd",
-"title":"[itch.io] Wash the Pirate's Gold kostenlos – Open-World-Piraten- und Wirtschaftssimulation (100 % Rabatt)",
-"link":"https://www.mydealz.de/deals/itchio-wash-the-pirates-gold-kostenlos-open-world-piraten-und-wirtschaftssimulation-100-rabatt-2896804?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=itchio-wash-the-pirates-gold-kostenlos-open-world-piraten-und-wirtschaftssimulation-100-rabatt-2896804",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"itch.io",
-"desc":"Bei itch.io könnt ihr euch bis zum 31.12.2026 die Piraten- und Wirtschaftssimulation Wash the Pirate's Gold kostenlos sichern. Der regulär angegebene Preis beträgt 4,99 US-Dollar. Ihr schuldet einem …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":"2026-12-31",
-"pub":"2026-12-16T22:48+01:00",
-"seen":"2026-12-17T02:27+01:00",
-"tags":[],
 "hot":null,
 "curated":false,
 "evergreen":false
