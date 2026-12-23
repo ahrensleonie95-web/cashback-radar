@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T02:33+01:00",
+"updated":"2026-12-23T06:14+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -47,8 +47,91 @@
 "count":0
 }
 ],
-"count":695,
+"count":697,
 "deals":[
+{
+"id":"5ef9c1eaf690",
+"title":"ZEN.COM Multi-Währungs-Konto - KwK - Kunden werben Kunden: 20 € für Werber + 90 Tage „Better Plan“ & 7 € Freudestein für Neukunden",
+"link":"https://www.mydealz.de/deals/zencom-multi-wahrungs-konto-kwk-kunden-werben-kunden-20-eur-fur-werber-90-tage-better-plan-7-eur-freudestein-fur-neukunden-2900436?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=zencom-multi-wahrungs-konto-kwk-kunden-werben-kunden-20-eur-fur-werber-90-tage-better-plan-7-eur-freudestein-fur-neukunden-2900436",
+"cat":"kwk",
+"src":"mydealz Finanzen",
+"merchant":null,
+"desc":"Zen.com Multi-Währungs-Konto Kunden werben Kunden: 20 € für Werber + 90 Tage „Better Plan“ & 7 € Freudestein für Neukunden Kurzübersicht Kontoart: Multi-Währungs-Konto inkl. virtueller & physischer …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-23T06:01+01:00",
+"seen":"2026-12-23T06:14+01:00",
+"tags":[
+"Neukunden",
+"Freunde werben"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"af2ac87c1d97",
+"title":"1822direkt Tagesgeld | 3,0 % p.a. für 6 Monate + Prämie 50 EUR (Bestandskunden, personalisiert?)",
+"link":"https://www.mydealz.de/deals/1822direkt-tagesgeld-eff-5-6-pa-30-pa-fur-6-monate-pramie-50-eur-bestandskunden-personalisiert-2900440?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=1822direkt-tagesgeld-eff-5-6-pa-30-pa-fur-6-monate-pramie-50-eur-bestandskunden-personalisiert-2900440",
+"cat":"geldanlage",
+"src":"mydealz Finanzen",
+"merchant":"1822direkt Bank",
+"desc":"Die 1822direkt hat aktuell eine Prämienaktion fürs Tagesgeldkonto für Neu- und Bestandskunden. Laut der verlinkten Webseite darf aber in den letzten 12 Monate kein Tagesgeldkonto bestanden haben. Es gibt 50 € …",
+"badge":"50 €",
+"value":50.0,
+"start":null,
+"end":null,
+"pub":"2026-12-23T03:43+01:00",
+"seen":"2026-12-23T06:14+01:00",
+"tags":[
+"Personalisiert"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"526436438d9a",
+"title":"App Star Rover - Stargazing Guide (Android, Google Play) kostenlos",
+"link":"https://www.mydealz.de/deals/app-star-rover-stargazing-guide-android-google-play-kostenlos-2900439?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=app-star-rover-stargazing-guide-android-google-play-kostenlos-2900439",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"Google Play",
+"desc":"Was leuchtet da so hell neben dem Mond? Heb dein Handy und richte es auf den Lichtpunkt. Mit eingeschaltetem Kompass zeigt dir Star Rover genau den Himmelsausschnitt, auf den du gerade schaust. Tippe den …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-23T03:26+01:00",
+"seen":"2026-12-23T06:14+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"bc771911b3da",
+"title":"Spiel Traffic Jam Cars Puzzle Legend (Android, Google Play) kostenlos",
+"link":"https://www.mydealz.de/deals/spiel-traffic-jam-cars-puzzle-legend-android-google-play-kostenlos-2900437?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=spiel-traffic-jam-cars-puzzle-legend-android-google-play-kostenlos-2900437",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"Google Play",
+"desc":"Willkommen bei Traffic Jam Cars Puzzle Legend! Schnallen Sie sich an, hol deine Karten raus und genieß eine Reise voller Abenteuer in einer Puzzle-Stadt voller Match-3-Spaß zusammen mit Ihrer Familie! Umfass …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-23T03:15+01:00",
+"seen":"2026-12-23T06:14+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"2cfb36da831d",
 "title":"[Gratis] Ashampoo Sharpen 5 SE: Fotos mit KI nachschärfen, Vollversion kostenlos (Preis bei Ashampoo: 12 €, UVP 50 €)",
@@ -5059,27 +5142,6 @@
 "evergreen":false
 },
 {
-"id":"4194c57c6af6",
-"title":"[Lokal Büren bei Paderborn] Kostenloser Eintritt ins Historische Museum der Wewelsburg vom 19. bis 30. Dezember",
-"link":"https://www.mydealz.de/deals/lokal-buren-bei-paderborn-kostenloser-eintritt-ins-historische-museum-der-wewelsburg-vom-19-bis-30-dezember-2898047?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=lokal-buren-bei-paderborn-kostenloser-eintritt-ins-historische-museum-der-wewelsburg-vom-19-bis-30-dezember-2898047",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":null,
-"desc":"Falls ihr zwischen den Feiertagen noch nach einem Ausflugsziel im Raum Paderborn sucht: Vom 19. bis 30. Dezember kommt ihr kostenlos ins Historische Museum der Wewelsburg. Erwachsene zahlen normalerweise 3 € …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":"2026-12-30",
-"pub":"2026-12-18T22:06+01:00",
-"seen":"2026-12-19T02:26+01:00",
-"tags":[
-"Lokal"
-],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"74e1612035a6",
 "title":"Geld für 1x Express-Reis ODER Street Food zurück erhalten",
 "link":"https://www.dealdoktor.de/user-deals/geld-fuer-1x-express-reis-oder-street-food-zurueck-erhalten/",
@@ -5094,27 +5156,6 @@
 "pub":"2026-12-18T21:07+01:00",
 "seen":"2026-12-18T21:58+01:00",
 "tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"b962c86d4e25",
-"title":"[Lokal Berlin] GRATIS Roboter programmieren & KI entdecken – Familien-Mitmachworkshop im Futurium am 20.12. & 27.12. – ohne Anmeldung",
-"link":"https://www.mydealz.de/deals/lokal-berlin-gratis-roboter-programmieren-ki-entdecken-familien-mitmachworkshop-im-futurium-am-2012-2712-ohne-anmeldung-2897975?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=lokal-berlin-gratis-roboter-programmieren-ki-entdecken-familien-mitmachworkshop-im-futurium-am-2012-2712-ohne-anmeldung-2897975",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":null,
-"desc":"Hallo ihr Lieben Ich habe wieder eine schöne kostenlose Ausflugsidee für Familien mit Kindern entdeckt – diesmal für kleine und große Technikfans! Im Futurium in Berlin könnt ihr gemeinsam die spannende Welt …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-18T19:05+01:00",
-"seen":"2026-12-18T21:58+01:00",
-"tags":[
-"Lokal"
-],
 "hot":null,
 "curated":false,
 "evergreen":false
