@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-23T06:14+01:00",
+"updated":"2026-12-23T10:11+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -24,7 +24,7 @@
 {
 "name":"mydealz Handy und Internet",
 "ok":true,
-"count":20
+"count":19
 },
 {
 "name":"DealDoktor Gratis",
@@ -34,7 +34,7 @@
 {
 "name":"DealDoktor Finanzen",
 "ok":true,
-"count":8
+"count":7
 },
 {
 "name":"DealDoktor Lebensmittel",
@@ -47,8 +47,145 @@
 "count":0
 }
 ],
-"count":697,
+"count":700,
 "deals":[
+{
+"id":"9f8852bcbdfc",
+"title":"Classic Luxury watch face [WearOS Watchface][Google Play Store]",
+"link":"https://www.mydealz.de/deals/classic-luxury-watch-face-wearos-watchfacegoogle-play-store-2900544?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=classic-luxury-watch-face-wearos-watchfacegoogle-play-store-2900544",
+"cat":"mobilfunk",
+"src":"mydealz Freebies",
+"merchant":"Google Play",
+"desc":"Im Play Store gibt's aktuell das Watchface \"Classic Luxury watch face\" für 0€. Viel Spaß. kompatibel mit WearOS Smartwatches Keine Companion App vorhanden - nur mit kompatibler Smartwatch installierbar keine …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-23T09:57+01:00",
+"seen":"2026-12-23T10:11+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"1b2791892737",
+"title":"Gratis Heißgetränk bei jedem Besuch | Ikea Family | Erinnerungs-/Dauerdeal | bundesweit [IKEA]",
+"link":"https://www.mydealz.de/deals/gratis-heissgetrank-bei-jedem-besuch-ikea-family-bundesweit-ikea-2701172?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=gratis-heissgetrank-bei-jedem-besuch-ikea-family-bundesweit-ikea-2701172",
+"cat":"lebensmittel",
+"src":"mydealz Freebies",
+"merchant":"IKEA",
+"desc":"Hallo zusammen, bitte zerreißt mich nicht, wenns das Angebot schon länger gibt, mir ist es erst jetzt aufgefallen. :) (Edit: Gibts wohl schon lange, aber vielleicht weiß es ja jemand jetzt der es davor nicht …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-23T09:32+01:00",
+"seen":"2026-12-23T10:11+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"4310a010d02b",
+"title":"Water Sort Puzzle - Premium - Offline kostenlosFreebie",
+"link":"https://www.mydealz.de/deals/water-sort-puzzle-premium-offline-kostenlosfreebie-2900520?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=water-sort-puzzle-premium-offline-kostenlosfreebie-2900520",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"Google Play",
+"desc":"Water Sort ist ein einfaches, unterhaltsames und fesselndes Sortier Puzzle, Spiel. Funktionen: Einfache Steuerung mit nur einem Finger flüssig und unkompliziert. Keine Internetverbindung erforderlich. …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-23T09:23+01:00",
+"seen":"2026-12-23T10:11+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"1b30596e9b33",
+"title":"c’t Notfall-Windows Anleitung als PDF gratis nur heute!",
+"link":"https://www.dealdoktor.de/user-deals/ct-notfall-windows-anleitung-als-pdf-gratis-nur-heute/",
+"cat":"gratis",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Troubleshooting-Dossier über ein 37-seitiges Dossier als PDF zum Download erläutert die Einrichtung und Nutzung Schritt für Schritt und enthält auch den Hinweis zum Download des System-Images.Wenn Windows …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-23T09:01+01:00",
+"seen":"2026-12-23T10:11+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"57e752409ab5",
+"title":"Audials Vision 2027 SE kostenlos statt 20 € – KI-Videooptimierung als Gratis-Vollversion bei CHIP!",
+"link":"https://www.dealdoktor.de/user-deals/audials-vision-2027-se-kostenlos-statt-20-e-ki-videooptimierung-als-gratis-vollversion-bei-chip/",
+"cat":"gratis",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Audials Vision 2027 SE kostenlos statt 20 € – KI-Videooptimierung als Gratis-Vollversion bei CHIP! Bei CHIP gibt es aktuell die Vollversion Audials Vision 2027 SE kostenlos zum Download. Normalerweise kostet …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-23T08:59+01:00",
+"seen":"2026-12-23T10:11+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"0d44e5f6a6fa",
+"title":"Orthomol Sport gratis testen",
+"link":"https://www.dealdoktor.de/user-deals/orthomol-sport-gratis-testen/",
+"cat":"gratis",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Egal ob Breiten- oder Leistungssport: Wenn Du im Training alles gibst, braucht Dein Körper nicht nur Energie, sondern auch die passenden Mikronährstoffe. Aktuell kannst Du Dir eine kostenlose Tagesportion …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-23T08:30+01:00",
+"seen":"2026-12-23T10:11+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"dabb65ff2662",
+"title":"Festgeld 3,80 % p.a. 12,24,36 Monate İŞBANK Frankfurt (deutsche Einlagensicherung+Erweiterte (EdB & BdB), Neukunden & Bestandskunden",
+"link":"https://www.mydealz.de/deals/festgeld-380-pa-12-monate-isbank-frankfurt-deutsche-einlagensicherungerweiterte-edb-bdb-neukunden-bestandskunden-2900493?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=festgeld-380-pa-12-monate-isbank-frankfurt-deutsche-einlagensicherungerweiterte-edb-bdb-neukunden-bestandskunden-2900493",
+"cat":"geldanlage",
+"src":"mydealz Finanzen",
+"merchant":"ISBANK",
+"desc":"Die Isbank AG bietet mit 3,80% p.a. für 12,24,36* Monate Festgeld ab 2.500 € mit erweiterter deutscher Einlagensicherung die höchste Verzinsung aller Banken mit deutscher Einlagensicherung bei dieser …",
+"badge":"3,80 % Zinsen",
+"value":0.04,
+"start":null,
+"end":null,
+"pub":"2026-12-23T08:27+01:00",
+"seen":"2026-12-23T10:11+01:00",
+"tags":[
+"Neukunden"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"5ef9c1eaf690",
 "title":"ZEN.COM Multi-Währungs-Konto - KwK - Kunden werben Kunden: 20 € für Werber + 90 Tage „Better Plan“ & 7 € Freudestein für Neukunden",
@@ -286,12 +423,12 @@
 },
 {
 "id":"9a171d5de850",
-"title":"ZEIT leo: Gesundheits-Sonderheft (Kinder von 8-12) | 40/80 Hefte frei Haus an Schulen & Einrichtungen – gratis E-Paper für alle",
+"title":"ZEIT LEO Superkräfte-Magazin gratis bestellen – 40/80 Hefte kostenlos!",
 "link":"https://www.dealdoktor.de/user-deals/zeit-leo-gesundheits-sonderheft-kinder-von-8-12-40-80-hefte-frei-haus-an-schulen-einrichtungen-gratis-pdf-fuer-alle/",
 "cat":"gratis",
 "src":"DealDoktor Gratis",
 "merchant":null,
-"desc":"76‑seitige Sonderausgabe zur mentalen Gesundheit von Kindern gratis für Schulen und Einrichtungen; gratis E-Paper für alle Sonderausgabe ZEIT LEO Superkräfte-Magazin Inklusive Elternbeilage mit Tipps zum …",
+"desc":"Ihr könnt ZEIT LEO gratis bestellen: Für Schulen und Einrichtungen gibt es das 76-seitige ZEIT LEO Superkräfte-Magazin zur mentalen Gesundheit von Kindern kostenlos und frei Haus. Bestellbar sind 40 oder 80 …",
 "badge":"Gratis",
 "value":0.0,
 "start":null,
@@ -4887,25 +5024,6 @@
 "evergreen":false
 },
 {
-"id":"8e4523253483",
-"title":"(Amazon Kindle) Eine Hochzeit und ein Todesfall: Nosey Parker ermittelt-Reihe 1 | Cornwall Cosy Crime | abgeschl. Fall | eBook | 4,3*>1260",
-"link":"https://www.mydealz.de/deals/amazon-kindle-eine-hochzeit-und-ein-todesfall-nosey-parker-ermittelt-reihe-1-cornwall-cosy-crime-abgeschl-fall-ebook-431260-2898094?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=amazon-kindle-eine-hochzeit-und-ein-todesfall-nosey-parker-ermittelt-reihe-1-cornwall-cosy-crime-abgeschl-fall-ebook-431260-2898094",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"Amazon",
-"desc":"Hallo, bei Amazon bekommt Ihr derzeit Eine Hochzeit und ein Todesfall: Ein Cornwall Cosy Crime (Nosey Parker ermittelt-Reihe 1) gratis als eBook. Alle Bände der Nosey Parker ermittelt-Reihe können unabhängig …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-19T00:05+01:00",
-"seen":"2026-12-19T02:26+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"3024089ef720",
 "title":"Gratis Backpapier bei Penny ab 5 EUR Einkauf | Einlösung mehrerer Gratis Artikel in einem Einkauf möglich!",
 "link":"https://www.mydealz.de/deals/gratis-backpapier-bei-penny-ab-5-eur-einkauf-2898097?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=gratis-backpapier-bei-penny-ab-5-eur-einkauf-2898097",
@@ -4982,27 +5100,6 @@
 "evergreen":false
 },
 {
-"id":"350bcc458ac0",
-"title":"Spotify Hörbücher+ 3 Monate kostenlos | Audiobooks+ auch im Familien-Abo gratis | Hörbuch | vmtl. personalisiert",
-"link":"https://www.mydealz.de/deals/spotify-horbucher-3-monate-kostenlos-audiobooks-auch-im-familien-abo-gratis-vmtl-personalisiert-2898066?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=spotify-horbucher-3-monate-kostenlos-audiobooks-auch-im-familien-abo-gratis-vmtl-personalisiert-2898066",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"Spotify",
-"desc":"Bei SPOTIFY erhaltet ihr gerade ein ANGEBOT für 3x MONATE kostenlose Hörbücher / Audiobooks . Das ganze geht auch im Familien-Abo - dort habe ich das Angebot selbst erhalten. Enthalten sind dabei jeweils 15 …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-18T22:59+01:00",
-"seen":"2026-12-19T02:26+01:00",
-"tags":[
-"Personalisiert"
-],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"fde9bdad1989",
 "title":"(Amazon Kindle) Geist der vergangenen Weihnacht: Ein Geisterjäger-Krimi | abgeschlossener Fall | 4,6*>480 Bew.",
 "link":"https://www.mydealz.de/deals/amazon-kindle-geist-der-vergangenen-weihnacht-ein-geisterjager-krimi-abgeschlossener-fall-46480-bew-2898063?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=amazon-kindle-geist-der-vergangenen-weihnacht-ein-geisterjager-krimi-abgeschlossener-fall-46480-bew-2898063",
@@ -5062,25 +5159,6 @@
 "evergreen":false
 },
 {
-"id":"eb3da0bb9004",
-"title":"VST Blink (Audio to Midi) von Mercurial Tones kostenlos",
-"link":"https://www.mydealz.de/deals/vst-blink-audio-to-midi-von-mercurial-tones-kostenlos-2898056?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=vst-blink-audio-to-midi-von-mercurial-tones-kostenlos-2898056",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":null,
-"desc":"Blink ist ein Audio-zu-MIDI-Plug-in und Standalone-Tool von Mercurial Tones, mit dem sich Audiodateien in bearbeitbare MIDI-Noten umwandeln lassen. Spurentrennung im Mix: Im Multi -Modus trennt Blink komplette …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-18T22:33+01:00",
-"seen":"2026-12-19T02:26+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"d64f517f5251",
 "title":"Doodle Notes Sketch Watch Face [WearOS Watchface][Google Play Store]",
 "link":"https://www.mydealz.de/deals/doodle-notes-sketch-watch-face-wearos-watchfacegoogle-play-store-2898052?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=doodle-notes-sketch-watch-face-wearos-watchfacegoogle-play-store-2898052",
@@ -5097,25 +5175,6 @@
 "tags":[
 "App"
 ],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"3b02d129f81c",
-"title":"VST Topline Vocal Tune von Universal Audio kostenlos",
-"link":"https://www.mydealz.de/deals/vst-topline-vocal-tune-von-universal-audio-kostenlos-2898050?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=vst-topline-vocal-tune-von-universal-audio-kostenlos-2898050",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":null,
-"desc":"Topline Vocal Tune ist ein Echtzeit-Plug-in zur Tonhöhenkorrektur von Gesang von Universal Audio. Echtzeit-Tonhöhenkorrektur: Ermöglicht das Abhören der korrigierten Stimme mit extrem geringer Latenz direkt …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-18T22:22+01:00",
-"seen":"2026-12-19T02:26+01:00",
-"tags":[],
 "hot":null,
 "curated":false,
 "evergreen":false
