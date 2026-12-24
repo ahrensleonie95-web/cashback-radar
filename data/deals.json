@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24T02:32+01:00",
+"updated":"2026-12-24T06:16+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -49,6 +49,25 @@
 ],
 "count":711,
 "deals":[
+{
+"id":"52597dc8cd3f",
+"title":"Wintermarkt auf dem kleinen Apfelhof Fünf - Fünf Alpakas für die Liebe - Gratis-Hörbuch zu Weihnachten (Thalia)",
+"link":"https://www.mydealz.de/deals/wintermarkt-auf-dem-kleinen-apfelhof-funf-funf-alpakas-fur-die-liebe-gratis-horbuch-zu-weihnachten-thalia-2901014?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=wintermarkt-auf-dem-kleinen-apfelhof-funf-funf-alpakas-fur-die-liebe-gratis-horbuch-zu-weihnachten-thalia-2901014",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"Thalia",
+"desc":"Moin, Über die Aktionsseite von Thalia erhaltet ihr zu Weihnachten 2 eBooks und ein Hörbuch kostenlos Die Ebooks wurden hier schon vorab geteilt Deals: Die Stunde der Schwestern von Katja Maybach Glut von Sven …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-24T06:09+01:00",
+"seen":"2026-12-24T06:16+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"175bc1a547e0",
 "title":"[Globus Markthalle] 1 Weihnachtsstern (Dinkel-Gewürzrührkuchen mit kakaohaltiger Fettglasur) 150 g gratis",
@@ -5138,25 +5157,6 @@
 "tags":[
 "App"
 ],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"e6fd976f72b2",
-"title":"Moonshot EDU Brettspiel gratis bestellen – kostenlos für Lerneinrichtungen!",
-"link":"https://www.dealdoktor.de/user-deals/moonshot-edu-gratis-brettspiel-fuer-kinder-zur-foerderung-der-kreativitaet/",
-"cat":"gratis",
-"src":"DealDoktor Gratis",
-"merchant":null,
-"desc":"Ihr sucht kostenloses Lernmaterial für eure Einrichtung? Mit Moonshot EDU gratis bestellen könnt ihr euch über die Telekom Stiftung ein Brettspiel sichern, das Kreativität und Zukunftskompetenzen bei Kindern …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-19T14:58+01:00",
-"seen":"2026-12-19T17:56+01:00",
-"tags":[],
 "hot":null,
 "curated":false,
 "evergreen":false
