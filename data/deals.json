@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25T02:30+01:00",
+"updated":"2026-12-25T06:18+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -47,7 +47,7 @@
 "count":0
 }
 ],
-"count":719,
+"count":720,
 "deals":[
 {
 "id":"b4b40595f104",
@@ -61,7 +61,7 @@
 "value":0.0,
 "start":null,
 "end":null,
-"pub":"2026-12-25T02:30+01:00",
+"pub":"2026-12-25T06:18+01:00",
 "seen":"2026-12-24T22:00+01:00",
 "tags":[],
 "hot":null,
@@ -80,9 +80,30 @@
 "value":0.0,
 "start":null,
 "end":null,
-"pub":"2026-12-25T02:30+01:00",
+"pub":"2026-12-25T06:18+01:00",
 "seen":"2026-12-24T22:00+01:00",
 "tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"cf4b2d06dcf2",
+"title":"[Teil-GzG] ab 04.01.2027 Dr Pepper – 1 € Cashback für die ersten 10.000 Teilnehmer",
+"link":"https://www.mydealz.de/deals/teil-gzg-ab-04012027-dr-pepper-1-eur-cashback-fur-die-ersten-10000-teilnehmer-2901403?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=teil-gzg-ab-04012027-dr-pepper-1-eur-cashback-fur-die-ersten-10000-teilnehmer-2901403",
+"cat":"lebensmittel",
+"src":"mydealz Geld zurück",
+"merchant":null,
+"desc":"[Teil-GzG ab 04.01.2027] Dr Pepper – 1 € Cashback für die ersten 10.000 Teilnehmer Ab dem 04.01.2027 startet Dr Pepper eine neue Cashback-Aktion. Für ein teilnehmendes Dr Pepper Produkt bekommt ihr 1 € zurück. …",
+"badge":"1 €",
+"value":1.0,
+"start":"2027-01-04",
+"end":null,
+"pub":"2026-12-25T02:46+01:00",
+"seen":"2026-12-25T06:18+01:00",
+"tags":[
+"Teil-Erstattung"
+],
 "hot":null,
 "curated":false,
 "evergreen":false
