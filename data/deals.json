@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-27T06:10+01:00",
+"updated":"2026-12-27T10:04+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -24,7 +24,7 @@
 {
 "name":"mydealz Handy und Internet",
 "ok":true,
-"count":15
+"count":16
 },
 {
 "name":"DealDoktor Gratis",
@@ -34,7 +34,7 @@
 {
 "name":"DealDoktor Finanzen",
 "ok":true,
-"count":5
+"count":6
 },
 {
 "name":"DealDoktor Lebensmittel",
@@ -47,7 +47,7 @@
 "count":1
 }
 ],
-"count":738,
+"count":740,
 "deals":[
 {
 "id":"5b6b58078089",
@@ -61,8 +61,69 @@
 "value":0.0,
 "start":null,
 "end":null,
-"pub":"2026-12-27T06:10+01:00",
+"pub":"2026-12-27T10:04+01:00",
 "seen":"2026-12-26T02:28+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"11375a045baa",
+"title":"Consorsbank Girokonto eröffnen + 200€ Prämie kassieren",
+"link":"https://www.dealdoktor.de/consorsbank-girokonto-praemie/",
+"cat":"bank",
+"src":"DealDoktor Finanzen",
+"merchant":null,
+"desc":"Neue Aktion bei der Consorsbank: Wenn ihr jetzt ein Girokonto eröffnet, bekommt ihr eine Prämie von satten 200€! Dafür müsst ihr das Konto nur ein paar Monate aktiv nutzen und der E-Mail-Werbung zustimmen. …",
+"badge":"200 €",
+"value":200.0,
+"start":null,
+"end":"2027-01-31",
+"pub":"2026-12-27T08:30+01:00",
+"seen":"2026-12-15T11:17+01:00",
+"tags":[
+"Neukunden"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"135eade3ef9c",
+"title":"Serien für die Feiertage: Apple TV kostenlos testen + unsere Streaming-Tipps",
+"link":"https://www.dealdoktor.de/user-deals/apple-tv-gratis/",
+"cat":"gratis",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Der Baum steht, der Plätzchenteller ist voll und draußen ist es ungemütlich? Dann fehlt nur noch die passende Serie für die Couch! Bei Apple TV (früher Apple TV+) laufen gerade gleich mehrere Staffeln ins …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-27T08:00+01:00",
+"seen":"2026-12-25T21:58+01:00",
+"tags":[
+"Neukunden"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"943df18de2c1",
+"title":"Vodafone GigaZuhause CableMax 1000: 1.000 Mbit/s, 49,99 €/Monat + 200 € Cashback, eff. 44,16 €/Monat (24 Monate)",
+"link":"https://www.mydealz.de/deals/vodafone-gigazuhause-cablemax-1000-1000-mbits-4999-eurmonat-200-eur-cashback-eff-4416-eurmonat-24-monate-2902306?utm_source=rss&utm_medium=rss&utm_campaign=group-telefon-internet&utm_content=vodafone-gigazuhause-cablemax-1000-1000-mbits-4999-eurmonat-200-eur-cashback-eff-4416-eurmonat-24-monate-2902306",
+"cat":"mobilfunk",
+"src":"mydealz Handy und Internet",
+"merchant":"Vodafone",
+"desc":"Für Kabel-Haushalte, die wirklich die volle Gigabit-Leitung nutzen: CableMax 1000 kostet bei Vodafone aktuell 49,99 € im Monat , dazu gibt es 200 € Cashback . Ich habe den Gesamtpreis für die 24 Monate …",
+"badge":"200 €",
+"value":200.0,
+"start":null,
+"end":null,
+"pub":"2026-12-27T07:01+01:00",
+"seen":"2026-12-27T10:04+01:00",
 "tags":[],
 "hot":null,
 "curated":false,
@@ -82,6 +143,25 @@
 "end":"2026-12-29",
 "pub":"2026-12-26T22:59+01:00",
 "seen":"2026-12-27T02:28+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"209fb6e8a136",
+"title":"25€ Gutschein Rewe- Pflegegutschein",
+"link":"https://www.mydealz.de/gutscheine/25eur-gutschein-rewe-pflegegutschein-2902260?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=25eur-gutschein-rewe-pflegegutschein-2902260",
+"cat":"drogerie",
+"src":"mydealz Freebies",
+"merchant":null,
+"desc":"Wer kann den Gutschein beantragen? Der Gutschein ist für Menschen mit einem anerkannten Pflegegrad gedacht. Das Formular kann selbst oder mit Unterstützung einer angehörigen Person ausgefüllt werden.",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-26T22:43+01:00",
+"seen":"2026-12-27T10:04+01:00",
 "tags":[],
 "hot":null,
 "curated":false,
@@ -1195,27 +1275,6 @@
 "pub":"2026-12-25T20:02+01:00",
 "seen":"2026-12-25T21:58+01:00",
 "tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"135eade3ef9c",
-"title":"Serien für die Feiertage: Apple TV kostenlos testen + unsere Streaming-Tipps",
-"link":"https://www.dealdoktor.de/user-deals/apple-tv-gratis/",
-"cat":"gratis",
-"src":"DealDoktor Gratis",
-"merchant":null,
-"desc":"Der Baum steht, der Plätzchenteller ist voll und draußen ist es ungemütlich? Dann fehlt nur noch die passende Serie für die Couch! Bei Apple TV (früher Apple TV+) laufen gerade gleich mehrere Staffeln ins …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-25T20:00+01:00",
-"seen":"2026-12-25T21:58+01:00",
-"tags":[
-"Neukunden"
-],
 "hot":null,
 "curated":false,
 "evergreen":false
@@ -4463,27 +4522,6 @@
 "pub":"2026-12-22T14:26+01:00",
 "seen":"2026-12-22T14:28+01:00",
 "tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"11375a045baa",
-"title":"Consorsbank Girokonto eröffnen + 200€ Prämie kassieren",
-"link":"https://www.dealdoktor.de/consorsbank-girokonto-praemie/",
-"cat":"bank",
-"src":"DealDoktor Finanzen",
-"merchant":null,
-"desc":"Neue Aktion bei der Consorsbank: Wenn ihr jetzt ein Girokonto eröffnet, bekommt ihr eine Prämie von satten 200€! Dafür müsst ihr das Konto nur ein paar Monate aktiv nutzen und der E-Mail-Werbung zustimmen. …",
-"badge":"200 €",
-"value":200.0,
-"start":null,
-"end":"2027-01-31",
-"pub":"2026-12-22T12:30+01:00",
-"seen":"2026-12-15T11:17+01:00",
-"tags":[
-"Neukunden"
-],
 "hot":null,
 "curated":false,
 "evergreen":false
