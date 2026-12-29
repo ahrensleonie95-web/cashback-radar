@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T07:03+01:00",
+"updated":"2026-12-29T10:17+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -34,7 +34,7 @@
 {
 "name":"DealDoktor Finanzen",
 "ok":true,
-"count":6
+"count":5
 },
 {
 "name":"DealDoktor Lebensmittel",
@@ -47,8 +47,171 @@
 "count":1
 }
 ],
-"count":751,
+"count":759,
 "deals":[
+{
+"id":"382f509be936",
+"title":"[Marktguru] Heinz Remoulade 400ml Gratis testen (GzG / 100% Cashback)",
+"link":"https://www.mydealz.de/deals/marktguru-heinz-remoulade-400ml-gratis-testen-gzg-2903316?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=marktguru-heinz-remoulade-400ml-gratis-testen-gzg-2903316",
+"cat":"portale",
+"src":"mydealz Geld zurück",
+"merchant":"marktguru",
+"desc":"Marktguru knallt die Angebote mit den Saucen einfach noch mal raus. Bald ist das Baden in Saucen dann für lau möglich :D Kurzinfo zur Aktion ・ Start der Aktion: 29.12.2026 09:00 Uhr ・ Aktion: 100 % Cashback …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-29T09:08+01:00",
+"seen":"2026-12-29T10:17+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"12cce04775e9",
+"title":"Heinz Curry Gewürz, 100% cashback, GzG, Über Marktguru",
+"link":"https://www.mydealz.de/deals/heinz-curry-gewurz-100-cashback-gzg-uber-marktguru-2903315?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=heinz-curry-gewurz-100-cashback-gzg-uber-marktguru-2903315",
+"cat":"portale",
+"src":"mydealz Geld zurück",
+"merchant":null,
+"desc":"Kurzinfo zur Aktion Start der Aktion: 29.12.2026 09:00 Uhr Aktion: 100% Cashback beim Kauf von Heinz Curry Gewürz Ketchup 1 Einlösungen pro User Wo gültig: im stationären Handel in Deutschland …",
+"badge":"Gratis",
+"value":0.0,
+"start":"2026-12-29",
+"end":null,
+"pub":"2026-12-29T09:07+01:00",
+"seen":"2026-12-29T10:17+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"bec7bbfd1ec2",
+"title":"Heinz Feinkostsaucen, 100% cashback, GzG, über Marktguru",
+"link":"https://www.mydealz.de/deals/heinz-feinkostsaucen-100-cashback-gzg-uber-marktguru-2903314?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=heinz-feinkostsaucen-100-cashback-gzg-uber-marktguru-2903314",
+"cat":"portale",
+"src":"mydealz Geld zurück",
+"merchant":null,
+"desc":"Kurzinfo zur Aktion Start der Aktion: 29.12.2026 09:00 Uhr Aktion: 100 % Cashback beim Kauf von Heinz Feinkostsaucen 220ml verschiedene Sorten. Andere Produktgrößen sind nicht Teil der Aktion. Wo gültig: Alle …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-29T09:05+01:00",
+"seen":"2026-12-29T10:17+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"b64d92086a2a",
+"title":"Heinz Remoulade (400 ml) – 100 % Cashback über marktguru",
+"link":"https://www.dealdoktor.de/user-deals/heinz-remoulade-400-ml-100-cashback-gratis/",
+"cat":"portale",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Über die marktguru App könnt ihr euch aktuell 100 % Cashback auf eine Flasche Heinz Remoulade (400 ml) sichern und diese somit komplett gratis testen! ​Die wichtigsten Infos im Überblick: ​Aktion: 100 % …",
+"badge":"Gratis",
+"value":0.0,
+"start":"2026-12-29",
+"end":null,
+"pub":"2026-12-29T09:03+01:00",
+"seen":"2026-12-29T10:17+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"30a6187c4c9e",
+"title":"Consorsbank 4,00% p.a. 5 Monate Tagesgeld Neukunden,100€ KwK (Payback 4.000) Prämie, eID möglich, Bestandskunden 4,0% p.a. 6M.ohne Tagesgeld",
+"link":"https://www.mydealz.de/deals/consorsbank-400-pa-tagesgeld-5-monate-neukunden-30eur-kwk-pramie-eid-moglich-2903312?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=consorsbank-400-pa-tagesgeld-5-monate-neukunden-30eur-kwk-pramie-eid-moglich-2903312",
+"cat":"kwk",
+"src":"mydealz Finanzen",
+"merchant":"Consorsbank",
+"desc":"Die consorsbank erhöht ihr Tagesgeld Angebot von nun 3,80% auf 4,00% p.a. 5 Monate garantiert. Die Konto eröffnung ist bequem über eID möglich. Eckdaten : 4,00 % p.a. für Neukunden für 5 Monate …",
+"badge":"100 €",
+"value":100.0,
+"start":null,
+"end":null,
+"pub":"2026-12-29T09:02+01:00",
+"seen":"2026-12-29T10:17+01:00",
+"tags":[
+"Neukunden",
+"Freunde werben"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"a8ef15297cc4",
+"title":"Heinz Curry Gewürz Ketchup – 100 % Cashback über marktguru",
+"link":"https://www.dealdoktor.de/user-deals/heinz-curry-gewuerz-ketchup-100-cashback-gratis/",
+"cat":"lebensmittel",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Über die marktguru App könnt ihr euch aktuell 100 % Cashback beim Kauf von Heinz Curry Gewürz Ketchup sichern und das Produkt somit komplett gratis testen! ​Die wichtigsten Infos im Überblick: ​Aktion: 100 % …",
+"badge":"Gratis",
+"value":0.0,
+"start":"2026-12-29",
+"end":null,
+"pub":"2026-12-29T09:02+01:00",
+"seen":"2026-12-29T10:17+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"752cb791ee5e",
+"title":"Heinz Feinkostsaucen (220 ml, verschiedene Sorten) – 100 % Cashback über marktguru",
+"link":"https://www.dealdoktor.de/user-deals/heinz-feinkostsaucen-220-ml-verschiedene-sorten-100-cashback-gratis/",
+"cat":"portale",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Über die marktguru App könnt ihr euch aktuell 100 % Cashback auf eine Flasche Heinz Feinkostsaucen (220 ml, verschiedene Sorten) sichern und die Sauce somit komplett gratis testen! ​Die wichtigsten Infos im …",
+"badge":"Gratis",
+"value":0.0,
+"start":"2026-12-29",
+"end":null,
+"pub":"2026-12-29T09:01+01:00",
+"seen":"2026-12-29T10:17+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"e676aaf84bed",
+"title":"[CHECK24] 200 € Bonus für das kostenlose N26 Girokonto (bei digitalem Kontoumzug)",
+"link":"https://www.mydealz.de/deals/check24-200-eur-bonus-fur-das-kostenlose-n26-girokonto-bei-digitalem-kontoumzug-2903296?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=check24-200-eur-bonus-fur-das-kostenlose-n26-girokonto-bei-digitalem-kontoumzug-2903296",
+"cat":"bank",
+"src":"mydealz Finanzen",
+"merchant":"CHECK24",
+"desc":"Deal wieder verfügbar! 200 € Exklusivbonus fürs N26 Girokonto Als Neukunde N26 Konto eröffnen, altes Girokonto automatisiert über den digitalen CHECK24 Kontoumzug umziehen und kündigen (Auftrag zur Schließung …",
+"badge":"200 €",
+"value":200.0,
+"start":null,
+"end":null,
+"pub":"2026-12-29T08:08+01:00",
+"seen":"2026-12-29T10:17+01:00",
+"tags":[
+"Neukunden"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"af4a96e5bea0",
 "title":"Höffner: Currywurst gratis mit Gutschein von TAG24 (28. bis 31.12.)",
@@ -680,16 +843,16 @@
 },
 {
 "id":"931bc03d9a19",
-"title":"LONG4LASHES – GELD ZURÜCK BEI UNZUFRIEDENHEIT!",
+"title":"Long4Lashes Geld-zurück-Garantie: Wimpern- & Augenbrauenseren testen – bis zu 20 € zurück!",
 "link":"https://www.dealdoktor.de/user-deals/long4lashes-geld-zurueck-bei-unzufriedenheit/",
 "cat":"gratis",
 "src":"DealDoktor Gratis",
 "merchant":null,
-"desc":"Wimpern- oder Augenbrauenserum ausprobieren und bei Unzufriedenheit den Kaufpreis zurückbekommen? Long4Lashes bietet eine Geld-zurück-Garantie für ausgewählte Produkte an! Teilnehmende Produkte: Long4Lashes …",
-"badge":"Geld zurück",
-"value":0.0,
+"desc":"Wimpern- oder Augenbrauenserum ausprobieren und bei Unzufriedenheit den Kaufpreis zurückbekommen? Long4Lashes bietet mit long4lashes Cashback eine Geld-zurück-Garantie für ausgewählte Produkte an! So geht’s …",
+"badge":"20 €",
+"value":20.0,
 "start":null,
-"end":"2027-03-31",
+"end":null,
 "pub":"2026-12-28T10:27+01:00",
 "seen":"2026-12-28T10:29+01:00",
 "tags":[],
