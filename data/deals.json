@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T02:30+01:00",
+"updated":"2026-12-30T06:19+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -47,8 +47,29 @@
 "count":1
 }
 ],
-"count":781,
+"count":782,
 "deals":[
+{
+"id":"4fe5d9c2f139",
+"title":"TF Bank Mastercard Gold Kreditkarte (über Kreditkartenfibel.de) - 60 Euro Neukundenbonus - 0 Euro Jahresgebühr - Keine Fremdwährungsgebühr",
+"link":"https://www.mydealz.de/deals/tf-bank-mastercard-gold-kreditkarte-uber-kreditkartenfibelde-60-euro-neukundenbonus-0-euro-jahresgebuhr-keine-fremdwahrungsgebuhr-2903785?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=tf-bank-mastercard-gold-kreditkarte-uber-kreditkartenfibelde-60-euro-neukundenbonus-0-euro-jahresgebuhr-keine-fremdwahrungsgebuhr-2903785",
+"cat":"bank",
+"src":"mydealz Finanzen",
+"merchant":"TF Bank",
+"desc":"Beim Aufruf der awa7 Seite erscheint folgendes Pop-Up, bei dem man 60 Euro Bonus bei Beantragung einer TF Bank Mastercard Gold erhalten kann …",
+"badge":"60 €",
+"value":60.0,
+"start":null,
+"end":null,
+"pub":"2026-12-30T03:37+01:00",
+"seen":"2026-12-30T06:19+01:00",
+"tags":[
+"Neukunden"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"012cbeb9592c",
 "title":"Google Vids: Bis zu 25 KI-Videos kostenlos erstellen (bis 31. Januar 2027)",
