@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T18:07+01:00",
+"updated":"2026-12-30T22:03+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -24,7 +24,7 @@
 {
 "name":"mydealz Handy und Internet",
 "ok":true,
-"count":14
+"count":15
 },
 {
 "name":"DealDoktor Gratis",
@@ -39,7 +39,7 @@
 {
 "name":"DealDoktor Lebensmittel",
 "ok":true,
-"count":1
+"count":2
 },
 {
 "name":"DealDoktor Drogerie",
@@ -47,8 +47,129 @@
 "count":1
 }
 ],
-"count":790,
+"count":795,
 "deals":[
+{
+"id":"71ed9d54f467",
+"title":"IWF R1 | ISACWATCH [WearOS Watchface][Google Play Store]",
+"link":"https://www.mydealz.de/deals/iwf-r1-isacwatch-wearos-watchfacegoogle-play-store-2904254?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=iwf-r1-isacwatch-wearos-watchfacegoogle-play-store-2904254",
+"cat":"drogerie",
+"src":"mydealz Freebies",
+"merchant":"Google Play",
+"desc":"Im Play Store gibt's aktuell das Watchface \"IWF R1 | ISACWATCH\" für 0€. Euch allen einen schönen Abend. :) kompatibel mit WearOS Smartwatches Companion App vorhanden - Nutzer die aktuell keine kompatible …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-30T21:00+01:00",
+"seen":"2026-12-30T22:03+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"31e8dfdcf65c",
+"title":"Gradient Ultra - Watch Face [WearOS Watchface][Google Play Store]",
+"link":"https://www.mydealz.de/deals/gradient-ultra-watch-face-wearos-watchfacegoogle-play-store-2904251?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=gradient-ultra-watch-face-wearos-watchfacegoogle-play-store-2904251",
+"cat":"drogerie",
+"src":"mydealz Freebies",
+"merchant":"Google Play",
+"desc":"Im Play Store gibt's aktuell das Watchface \"Gradient Ultra - Watch Face\" für 0€. Euch allen einen schönen Abend. :) kompatibel mit WearOS Smartwatches Companion App vorhanden - Nutzer die aktuell keine …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-30T20:53+01:00",
+"seen":"2026-12-30T22:03+01:00",
+"tags":[
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"4756f60ee1e4",
+"title":"[Osnabrück] Museumsquartier: Ausstellung Vordemberge-Gildewart zur Eröffnung gratis am 22.01. | regulärer Eintritt 10 €",
+"link":"https://www.mydealz.de/deals/osnabruck-museumsquartier-ausstellung-vordemberge-gildewart-zur-eroffnung-gratis-am-2201-regularer-eintritt-10-eur-2904220?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=osnabruck-museumsquartier-ausstellung-vordemberge-gildewart-zur-eroffnung-gratis-am-2201-regularer-eintritt-10-eur-2904220",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":null,
+"desc":"Für alle aus Osnabrück und Umgebung: Am Freitag, 22. Januar 2027, könnt ihr zur öffentlichen Eröffnung der Ausstellung „Das bessere Leben ist jetzt!“ kostenlos ins Museumsquartier (MQ4). Los geht es um 17 Uhr …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-30T20:09+01:00",
+"seen":"2026-12-30T22:03+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"d321140b119a",
+"title":"[Payback] Tägliche Belohnung /Freebie durch App Login - personalisiert - Einmal pro Tag und pro Konto abholbar",
+"link":"https://www.mydealz.de/deals/payback-tagliche-belohnung-freebie-durch-app-login-personalisiert-einmal-pro-tag-und-pro-konto-abholbar-2904218?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=payback-tagliche-belohnung-freebie-durch-app-login-personalisiert-einmal-pro-tag-und-pro-konto-abholbar-2904218",
+"cat":"bank",
+"src":"mydealz Freebies",
+"merchant":null,
+"desc":"Da es bestimmt noch einige gibt, die dieses Angebot noch nicht kennen, oder die Einstellung eventuell übersehen haben, hier nochmal der Deal dazu. PAYBACK App: Täglich 1 Punkt fürs Öffnen sammeln …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-30T20:02+01:00",
+"seen":"2026-12-30T22:03+01:00",
+"tags":[
+"Personalisiert",
+"App"
+],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"3bde474eefbb",
+"title":"Original Telekom MagentaMobil M Partnerkarte Deal: 2x Unlimited 5G für eff. 14,53€ mtl. (Hauptkarte + Partnerkarte)",
+"link":"https://www.dealdoktor.de/telekom-magentamobil-m/",
+"cat":"mobilfunk",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Bei LogiTel gibt es aktuell den Original Telekom MagentaMobil M Tarif inklusive einer Mobil Pluskarte mit unbegrenztem 5G/LTE Datenvolumen für effektiv 14,53€ pro SIM-Karte (29,07€ insgesamt). Wir schauen uns …",
+"badge":null,
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-30T19:55+01:00",
+"seen":"2026-12-30T22:03+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"5593f64ca601",
+"title":"HSNstore: Bis zu 47 % Rabatt auf Sportnahrung, Supplements & Fitnessprodukte",
+"link":"https://www.mydealz.de/deals/hsnstore-bis-zu-47-rabatt-auf-sportnahrung-supplements-fitnessprodukte-2904176?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=hsnstore-bis-zu-47-rabatt-auf-sportnahrung-supplements-fitnessprodukte-2904176",
+"cat":"drogerie",
+"src":"mydealz Freebies",
+"merchant":"HSN",
+"desc":"Bei HSNstore bekommt ihr aktuell 47 % Rabatt auf das gesamte Sortiment! Egal ob Proteinpulver, Creatin, Aminosäuren, Vitamine, Booster oder weitere Supplements – jetzt könnt ihr bei eurem Einkauf ordentlich …",
+"badge":"47 % zurück",
+"value":0.47,
+"start":null,
+"end":null,
+"pub":"2026-12-30T18:16+01:00",
+"seen":"2026-12-30T22:03+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"b80dd69323a9",
 "title":"[Lenovo Legion] Evoland 2 kostenlos (Steam-Key, 9.500 angekündigte Keys, Warteschlange)",
@@ -4777,25 +4898,6 @@
 "badge":"Gratis",
 "value":0.0,
 "start":null,
-"end":null,
-"pub":"2026-12-24T21:22+01:00",
-"seen":"2026-12-24T22:00+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"a460b3443cc2",
-"title":"Kostenlose Hackschnitzel in Gummersbach",
-"link":"https://www.mydealz.de/deals/kostenlose-hackschnitzel-in-gummersbach-2901343?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=kostenlose-hackschnitzel-in-gummersbach-2901343",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":null,
-"desc":"Ab dem 27. Dezember kann man sich am Festplatz an der Steinmüllerallee in Gummersbach kostenlose Hackschnitzel abholen. Eine Schaufel und geeignete Behälter müssen mitgebracht werden.",
-"badge":"Gratis",
-"value":0.0,
-"start":"2026-12-27",
 "end":null,
 "pub":"2026-12-24T21:22+01:00",
 "seen":"2026-12-24T22:00+01:00",
