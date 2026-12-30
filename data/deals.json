@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-29T22:04+01:00",
+"updated":"2026-12-30T02:30+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -39,7 +39,7 @@
 {
 "name":"DealDoktor Lebensmittel",
 "ok":true,
-"count":2
+"count":1
 },
 {
 "name":"DealDoktor Drogerie",
@@ -47,7 +47,7 @@
 "count":1
 }
 ],
-"count":780,
+"count":781,
 "deals":[
 {
 "id":"012cbeb9592c",
@@ -481,6 +481,25 @@
 "evergreen":false
 },
 {
+"id":"43e85d6aa829",
+"title":"Switch 2 Zero Cashback – Pepsi, Lipton, 7UP & Co. gratis testen!",
+"link":"https://www.dealdoktor.de/user-deals/switch-2-zero-cashback-pepsi-lipton-7up-co-gratis-testen/",
+"cat":"lebensmittel",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Ihr wollt die zuckerfreien Drinks von PepsiCo probieren und dabei sparen? Mit der Switch 2 Zero Cashback Aktion bekommt ihr beim Kauf teilnehmender Produkte den Preis für Einzelflaschen und -dosen bis zu 2,19 …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-29T15:42+01:00",
+"seen":"2026-12-30T02:30+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
 "id":"d18953ae63d2",
 "title":"Business Card Maker: Logo Card | Visitenkarten erstellen und als JPG/PDF exportieren [Google Play Stor | Android]",
 "link":"https://www.mydealz.de/deals/business-card-maker-logo-card-visitenkarten-erstellen-und-als-jpgpdf-exportieren-google-play-stor-android-2903529?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=business-card-maker-logo-card-visitenkarten-erstellen-und-als-jpgpdf-exportieren-google-play-stor-android-2903529",
@@ -796,16 +815,16 @@
 },
 {
 "id":"f3167762c4b7",
-"title":"[Freebie] King of Defense 1, 2, 3 & 5 Premium (Android) kostenlos statt 10,06€ | 4 Tower-Defense-Spiele | Google Play | Teil 1+2 bis 29.12.",
+"title":"[Freebie] King of Defense 3 & 5 Premium (Android) kostenlos statt 3,98€ | 2 Tower-Defense-Spiele | Google Play | bis 11.1.27",
 "link":"https://www.mydealz.de/deals/freebie-king-of-defense-2-3-5-premium-android-kostenlos-statt-697eur-3-tower-defense-spiele-google-play-teil-2-bis-2912-2903425?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=freebie-king-of-defense-2-3-5-premium-android-kostenlos-statt-697eur-3-tower-defense-spiele-google-play-teil-2-bis-2912-2903425",
 "cat":"gratis",
 "src":"mydealz Freebies",
 "merchant":"Google Play",
-"desc":"Hallo zusammen, bei Google Play gibt's gerade vier Premium-Teile von King of Defense kostenlos. Einmal geholt, bleiben sie in eurem Google-Konto. • King of Defense Premium (Teil 1, sonst 3,09 €): nur noch bis …",
+"desc":"Hallo zusammen, bei Google Play gibt's gerade zwei Premium-Teile von King of Defense kostenlos. Einmal geholt, bleiben sie in eurem Google-Konto. • King of Defense 3 Premium (sonst 1,99 €): bis 12.01. um 0.59 …",
 "badge":"Gratis",
 "value":0.0,
 "start":null,
-"end":"2026-12-29",
+"end":"2027-01-11",
 "pub":"2026-12-29T12:30+01:00",
 "seen":"2026-12-29T14:28+01:00",
 "tags":[],
@@ -1367,25 +1386,6 @@
 "start":null,
 "end":null,
 "pub":"2026-12-28T16:43+01:00",
-"seen":"2026-12-28T18:14+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"27526f9d881e",
-"title":"[Epic Games Store PC] kostenlos Alien: Isolation (28.12.2026 - 29.12.2026)",
-"link":"https://www.mydealz.de/deals/epic-games-store-pc-kostenlos-alien-isolation-28122026-29122026-2903034?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=epic-games-store-pc-kostenlos-alien-isolation-28122026-29122026-2903034",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"Epic Games",
-"desc":"Huhu, das nächste kostenlose Spiel im Epic Games Store (PC) ist bekannt. Ab dem 28.12.2026 ist das Spiel bis zum 29.12.2026 kostenlos verfügbar und kann in diesem Zeitraum dauerhaft deiner Bibliothek …",
-"badge":"Gratis",
-"value":0.0,
-"start":"2026-12-28",
-"end":"2026-12-29",
-"pub":"2026-12-28T16:02+01:00",
 "seen":"2026-12-28T18:14+01:00",
 "tags":[],
 "hot":null,
@@ -2435,25 +2435,6 @@
 "end":null,
 "pub":"2026-12-27T07:01+01:00",
 "seen":"2026-12-27T10:04+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"4fc0d0ef3358",
-"title":"[Epic Games]The Seven Enchantments Kostenlos bis 29.12.2026 um 21:02 MEZ (in Deutschland nur mit VPN)",
-"link":"https://www.mydealz.de/deals/epic-gamesthe-seven-enchantments-kostenlos-bis-29122026-um-2102-mez-in-deutschland-nur-mit-vpn-2902263?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=epic-gamesthe-seven-enchantments-kostenlos-bis-29122026-um-2102-mez-in-deutschland-nur-mit-vpn-2902263",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"Epic Games",
-"desc":"Auf Epic Games gibt es bis zum 29.12.2026 um 21:02 MEZ das Spiel The Seven Enchantments Kostenlos uvp 8,99€,nur in Deutschland nicht,da geht es nur mit VPN,ohne VPN kommt dieser Fehler Dieser Inhalt ist für …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":"2026-12-29",
-"pub":"2026-12-26T22:59+01:00",
-"seen":"2026-12-27T02:28+01:00",
 "tags":[],
 "hot":null,
 "curated":false,
@@ -3922,27 +3903,6 @@
 "evergreen":false
 },
 {
-"id":"cdc3bef7e853",
-"title":"Traffix: Verkehrssimulator [Google Playstore]",
-"link":"https://www.mydealz.de/deals/traffix-verkehrssimulator-google-playstore-2901564?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=traffix-verkehrssimulator-google-playstore-2901564",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"Google Play",
-"desc":"Das Spiel \"Traffix: Verkehrssimulator\" ist bis zum 29.12. kostenlos. Der reguläre Preis liegt bei 2,39€. Bei über 1 Mio Downloads liegt die durchschnittliche Bewertung bei 4,5. Es sind weder Werbung noch …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":"2026-12-29",
-"pub":"2026-12-25T12:20+01:00",
-"seen":"2026-12-25T14:19+01:00",
-"tags":[
-"App"
-],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"dd6903d023a6",
 "title":"[Google Play]Gangster Crime City V6 bis 31.12.26, 00:59 kostenlos",
 "link":"https://www.mydealz.de/deals/google-playgangster-crime-city-v6-bis-311226-0059-kostenlos-2901556?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=google-playgangster-crime-city-v6-bis-311226-0059-kostenlos-2901556",
@@ -4131,27 +4091,6 @@
 "pub":"2026-12-25T08:30+01:00",
 "seen":"2026-12-09T11:15+01:00",
 "tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"45b86588097a",
-"title":"Eisenbahnen - Train Simulator [Google Playstore]",
-"link":"https://www.mydealz.de/deals/eisenbahnen-train-simulator-2876671?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=eisenbahnen-train-simulator-2876671",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"Google Play",
-"desc":"Das Spiel \"Eisenbahnen - Train Simulator\" ist bis zum 29.12.. kostenlos. Der reguläre Preis liegt bei 2,39€. Bei über 500K Downloads liegt die durchschnittliche Bewertung bei 3,5. Es sind weder Werbung noch …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":"2026-12-29",
-"pub":"2026-12-25T07:47+01:00",
-"seen":"2026-12-25T10:09+01:00",
-"tags":[
-"App"
-],
 "hot":null,
 "curated":false,
 "evergreen":false
@@ -4950,6 +4889,25 @@
 "Freunde werben",
 "Personalisiert"
 ],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"9742c6ccc70d",
+"title":"Sevdesk Buchhaltungstarif 1 Jahr komplett kostenlos",
+"link":"https://www.mydealz.de/deals/sevdesk-buchhaltungstarif-1-jahr-komplett-kostenlos-2900795?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=sevdesk-buchhaltungstarif-1-jahr-komplett-kostenlos-2900795",
+"cat":"gratis",
+"src":"mydealz Finanzen",
+"merchant":"sevDesk",
+"desc":"Aktuell gibt es über eine Kooperation von Fyrst (Deutsche Bank) mit Sevdesk einen Gutscheincode, mit dem man 1 Jahr kostenlos Sevdesk bekommt. Bezahlung von 0€ auf Rechnung ist möglich. Denkt an die …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-23T16:02+01:00",
+"seen":"2026-12-30T02:30+01:00",
+"tags":[],
 "hot":null,
 "curated":false,
 "evergreen":false
@@ -5939,6 +5897,25 @@
 "evergreen":false
 },
 {
+"id":"b6f6d6a42889",
+"title":"[GzG ab 04.01.27] - Ehrmann Glow25 Collagen Drink - gratis testen",
+"link":"https://www.mydealz.de/deals/gzg-ab-040127-ehrmann-coffedrink-glow-gratis-testen-2899449?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-ab-040127-ehrmann-coffedrink-glow-gratis-testen-2899449",
+"cat":"gratis",
+"src":"mydealz Geld zurück",
+"merchant":"Ehrmann",
+"desc":"Ab dem 04.01.2027 könnt ihr die Glow 25 Drinks von Ehrmann gratis testen. Jeden Morgen um 8 Uhr gibt's 111 neue Plätze, und was übrig bleibt, wandert in den nächsten Tag. Die Aktion läuft bis Ende April und …",
+"badge":"Gratis",
+"value":0.0,
+"start":"2027-01-04",
+"end":null,
+"pub":"2026-12-21T10:43+01:00",
+"seen":"2026-12-30T02:30+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
 "id":"12b2e0f78dec",
 "title":"Heinz Tomato Frito, Mayonnaise, Bull's-Eye & HP Saucen kaufen und 100 % Cashback erhalten über Marktguru (GzG)",
 "link":"https://www.mydealz.de/deals/jetzt-heinz-tomato-frito-mayonnaise-bulls-eye-hp-saucen-kaufen-und-100-cashback-erhalten-uber-marktguru-gzg-2899412?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=jetzt-heinz-tomato-frito-mayonnaise-bulls-eye-hp-saucen-kaufen-und-100-cashback-erhalten-uber-marktguru-gzg-2899412",
@@ -6313,6 +6290,25 @@
 "evergreen":false
 },
 {
+"id":"e440e029079a",
+"title":"[GzG ab 01.01.] Schwartau Samt Weniger Zucker, Extra Weniger Zucker oder Extra Zero Gratis Testen",
+"link":"https://www.mydealz.de/deals/gzg-ab-0101-schwartau-samt-weniger-zucker-extra-weniger-zucker-oder-extra-zero-gratis-testen-2899194?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-ab-0101-schwartau-samt-weniger-zucker-extra-weniger-zucker-oder-extra-zero-gratis-testen-2899194",
+"cat":"gratis",
+"src":"mydealz Geld zurück",
+"merchant":null,
+"desc":"Ihr möchtet die zuckerreduzierten Fruchtaufstriche von Schwartau einmal unverbindlich ausprobieren? Zum Start ins Jahr 2027 bietet Schwartau wieder eine Geld-zurück-Aktion an. Wer ein Glas der teilnehmenden …",
+"badge":"Gratis",
+"value":0.0,
+"start":"2027-01-01",
+"end":null,
+"pub":"2026-12-20T23:57+01:00",
+"seen":"2026-12-30T02:30+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
 "id":"208f6c116927",
 "title":"Apple iPhone 18 Pro 256 GB (Burgunder) + freenet 100 GB 5G Telekom (384 € Zuzahlung, 150 € CB, 150 € Portierung) eff. 3,11 € mtl.",
 "link":"https://www.mydealz.de/deals/apple-iphone-18-pro-256-gb-burgunder-freenet-100-gb-5g-telekom-384-eur-zuzahlung-150-eur-cb-150-eur-portierung-eff-311-eur-mtl-2899164?utm_source=rss&utm_medium=rss&utm_campaign=group-telefon-internet&utm_content=apple-iphone-18-pro-256-gb-burgunder-freenet-100-gb-5g-telekom-384-eur-zuzahlung-150-eur-cb-150-eur-portierung-eff-311-eur-mtl-2899164",
@@ -6542,6 +6538,25 @@
 "end":null,
 "pub":"2026-12-20T11:55+01:00",
 "seen":"2026-12-20T14:16+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"f05198c5197b",
+"title":"Klassik Radio Plus Premium – 1 Monat gratis testen (endet automatisch) mit Code auch Beats Radio",
+"link":"https://www.mydealz.de/deals/klassik-radio-plus-premium-1-monat-gratis-testen-endet-automatisch-mit-code-auch-beats-radio-2898886?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=klassik-radio-plus-premium-1-monat-gratis-testen-endet-automatisch-mit-code-auch-beats-radio-2898886",
+"cat":"gratis",
+"src":"mydealz Geld zurück",
+"merchant":null,
+"desc":"Auf der abgebildeten Print-Anzeige aus dem aktuellen Magazin Business Punk findet sich ein Gutschein-Code für Klassik Radio Plus Premium . Damit lässt sich der Premium-Zugang für 1 Monat kostenlos testen  …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2026-12-20T11:48+01:00",
+"seen":"2026-12-30T02:30+01:00",
 "tags":[],
 "hot":null,
 "curated":false,
