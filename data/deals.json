@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-30T22:03+01:00",
+"updated":"2026-12-31T02:27+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -47,8 +47,46 @@
 "count":1
 }
 ],
-"count":795,
+"count":791,
 "deals":[
+{
+"id":"a643e837f582",
+"title":"Deep Drift Signal Below kostenlos bei Steam (ab 15. Januar kostenpflichtig geplant)",
+"link":"https://www.dealdoktor.de/user-deals/deep-drift-signal-below-kostenlos-bei-steam-ab-15-januar-kostenpflichtig-geplant/",
+"cat":"gratis",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Deep Drift Signal Below könnt ihr euch bei Steam gerade noch kostenlos sichern. Das Entwicklerstudio Reed Games hat angekündigt, das Spiel am 15. Januar 2027 auf ein Kaufmodell umzustellen. Geplant sind dann …",
+"badge":"Gratis",
+"value":0.0,
+"start":"2027-01-15",
+"end":null,
+"pub":"2026-12-30T22:12+01:00",
+"seen":"2026-12-31T02:27+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"742add7015a7",
+"title":"Anna’s Quest kostenlos bei GOG: Point-and-Click-Adventure für Windows, macOS und Linux",
+"link":"https://www.dealdoktor.de/user-deals/annas-quest-kostenlos-bei-gog-point-and-click-adventure-fuer-windows-macos-und-linux/",
+"cat":"gratis",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Rätselfans aufgepasst: Anna’s Quest gibt es bei GOG gerade kostenlos, und zwar noch bis zum 02.01.2027 um 15 Uhr. Dahinter steckt ein klassisches Point-and-Click-Adventure von Daedalic Entertainment aus dem …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":"2027-01-02",
+"pub":"2026-12-30T22:06+01:00",
+"seen":"2026-12-31T02:27+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
 {
 "id":"71ed9d54f467",
 "title":"IWF R1 | ISACWATCH [WearOS Watchface][Google Play Store]",
@@ -362,7 +400,7 @@
 },
 {
 "id":"a5d4beead264",
-"title":"Kostenlose Führung „DDR-Ausstellung“ im Museum in der Kulturbrauerei am 03.01.27",
+"title":"Kostenlose Führung „DDR-Ausstellung“ im Museum in der Kulturbrauerei in Berlin am 03.01.27",
 "link":"https://www.dealdoktor.de/user-deals/kostenlose-fuehrung-ddr-ausstellung-im-museum-in-der-kulturbrauerei-am-03-01-27/",
 "cat":"gratis",
 "src":"DealDoktor Gratis",
@@ -1059,25 +1097,6 @@
 "evergreen":false
 },
 {
-"id":"3bc5f2b6c2bd",
-"title":"[Epic Games Store PC] kostenlos The Survivalists (29.12.2026 - 30.12.2026)",
-"link":"https://www.mydealz.de/deals/epic-games-store-pc-kostenlos-the-survivalists-29122026-30122026-2903543?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=epic-games-store-pc-kostenlos-the-survivalists-29122026-30122026-2903543",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"Epic Games",
-"desc":"Huhu, das nächste kostenlose Spiel im Epic Games Store (PC) ist bekannt. Ab dem 29.12.2026 ist das Spiel bis zum 30.12.2026 kostenlos verfügbar und kann in diesem Zeitraum dauerhaft deiner Bibliothek …",
-"badge":"Gratis",
-"value":0.0,
-"start":"2026-12-29",
-"end":"2026-12-30",
-"pub":"2026-12-29T16:02+01:00",
-"seen":"2026-12-29T18:10+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"0200737b4f44",
 "title":"[HaspaJoker] Girokonto: bis zu 250 € Prämie für Neukunden (50 € Startguthaben + 100 € KwK) + 100 € für Werber – eID möglich",
 "link":"https://www.mydealz.de/deals/haspajoker-girokonto-bis-zu-250-eur-pramie-fur-neukunden-50-eur-startguthaben-100-eur-kwk-100-eur-fur-werber-ohne-geldeingang-2903531?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=haspajoker-girokonto-bis-zu-250-eur-pramie-fur-neukunden-50-eur-startguthaben-100-eur-kwk-100-eur-fur-werber-ohne-geldeingang-2903531",
@@ -1390,25 +1409,6 @@
 "tags":[
 "Lokal"
 ],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"390dba6b721a",
-"title":"[OpenAI] ChatGPT & Codex: Limit-Reset für den 29.12. angekündigt | kostenlos ohne Aufpreis | automatisch",
-"link":"https://www.mydealz.de/deals/openai-chatgpt-codex-limit-reset-fur-den-2912-angekundigt-kostenlos-ohne-aufpreis-automatisch-2903444?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=openai-chatgpt-codex-limit-reset-fur-den-2912-angekundigt-kostenlos-ohne-aufpreis-automatisch-2903444",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":"OpenAI",
-"desc":"Moin Moin, OpenAI will die Nutzungslimits von ChatGPT und Codex am 29.12. noch einmal kostenlos zurücksetzen. Angekündigt hat das Tibo Sottiaux, laut Notebookcheck Leiter von Codex bei OpenAI, auf X mit dem …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":"2026-12-30",
-"pub":"2026-12-29T13:03+01:00",
-"seen":"2026-12-29T14:28+01:00",
-"tags":[],
 "hot":null,
 "curated":false,
 "evergreen":false
@@ -5107,27 +5107,6 @@
 "evergreen":false
 },
 {
-"id":"3cd0fba68f13",
-"title":"10-fach PAYBACK °Punkte auf EveryWish-Gutscheine!",
-"link":"https://www.mydealz.de/deals/10-fach-payback-punkte-auf-everywish-gutscheine-2901026?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=10-fach-payback-punkte-auf-everywish-gutscheine-2901026",
-"cat":"portale",
-"src":"mydealz Freebies",
-"merchant":"PAYBACK",
-"desc":"PAYBACK-Aktion: 10-fach °Punkte auf EveryWish-Gutscheine! Aktuell gibt es bei PAYBACK eine Aktion, bei der ihr beim Kauf von EveryWish-Gutscheinen 10-fach °Punkte sammeln könnt. Die Aktion ist bis zum …",
-"badge":null,
-"value":0.0,
-"start":null,
-"end":"2026-12-30",
-"pub":"2026-12-24T06:49+01:00",
-"seen":"2026-12-24T10:12+01:00",
-"tags":[
-"App"
-],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"175bc1a547e0",
 "title":"[Globus Markthalle] 1 Weihnachtsstern (Dinkel-Gewürzrührkuchen mit kakaohaltiger Fettglasur) 150 g gratis",
 "link":"https://www.mydealz.de/deals/globus-1-weihnachtsstern-dinkel-gewurzruhrkuchen-mit-kakaohaltiger-fettglasur-150-g-gratis-2900991?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=globus-1-weihnachtsstern-dinkel-gewurzruhrkuchen-mit-kakaohaltiger-fettglasur-150-g-gratis-2900991",
@@ -8459,48 +8438,6 @@
 "pub":"2026-12-17T00:14+01:00",
 "seen":"2026-12-17T02:27+01:00",
 "tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"8477eaa35008",
-"title":"3,95% Tagesgeldaktion Suresse Direktbank für Bestandskunden für 3 Monate",
-"link":"https://www.mydealz.de/deals/395-tagesgeldaktion-suresse-direktbank-fur-bestandskunden-fur-3-monate-2896812?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=395-tagesgeldaktion-suresse-direktbank-fur-bestandskunden-fur-3-monate-2896812",
-"cat":"geldanlage",
-"src":"mydealz Finanzen",
-"merchant":"Suresse Direkt Bank",
-"desc":"Habe heute eine Mail bekommen, dass es wohl eine Tagesgeldaktion für Bestandeskunden bei der Suresse Direktbank gibt. 3,95% für 3 Monate (Januar bis März 2027) Im Einzahlungszeitraum (9. bis 30. Dezember) …",
-"badge":null,
-"value":0.0,
-"start":null,
-"end":"2026-12-30",
-"pub":"2026-12-16T23:55+01:00",
-"seen":"2026-12-17T02:27+01:00",
-"tags":[
-"Personalisiert"
-],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"c661bd3522fe",
-"title":"Personalisiert 3,95% Zinsen Suresse Bank",
-"link":"https://www.mydealz.de/deals/personalisiert-395-zinsen-suresse-bank-2896751?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=personalisiert-395-zinsen-suresse-bank-2896751",
-"cat":"geldanlage",
-"src":"mydealz Finanzen",
-"merchant":null,
-"desc":"Aktuell gibt's eine Aktion für Bestandskunden mit 3,95% Verzinsung. Scheint personalisiert zu sein. Details: Während des Einzahlungszeitraums (9. bis zum 30. Dezember) zahlen Sie neue Einlagen auf Ihr …",
-"badge":"3,95 % Zinsen",
-"value":0.04,
-"start":null,
-"end":"2026-12-30",
-"pub":"2026-12-16T20:44+01:00",
-"seen":"2026-12-16T22:00+01:00",
-"tags":[
-"Personalisiert"
-],
 "hot":null,
 "curated":false,
 "evergreen":false
@@ -12528,27 +12465,6 @@
 "value":250,
 "start":null,
 "end":"2027-02-14",
-"pub":"2026-12-08T08:00+01:00",
-"seen":"2026-12-08T08:00+01:00",
-"tags":[
-"Neukunden"
-],
-"hot":null,
-"curated":true,
-"evergreen":false
-},
-{
-"id":"8274d6a245f5k",
-"title":"Postbank Girokonto: 222 € Prämie ohne Gehaltseingang",
-"link":"https://www.biallo.de/konten-karten/news/postbank-zahlt-222-euro-fuers-girokonto-lohnt-der-wechsel/",
-"cat":"bank",
-"src":"biallo.de",
-"merchant":"Postbank",
-"desc":"Online eröffnen (Giro pur, plus, extra plus oder start direkt). Kein Postbank-Girokonto in den letzten 6 Monaten, Konto mindestens 12 Monate behalten. Kein Mindestumsatz nötig.",
-"badge":"222 €",
-"value":222,
-"start":null,
-"end":"2026-12-30",
 "pub":"2026-12-08T08:00+01:00",
 "seen":"2026-12-08T08:00+01:00",
 "tags":[
