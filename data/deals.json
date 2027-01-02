@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-02T06:08+01:00",
+"updated":"2027-01-02T10:03+01:00",
 "sources":[
 {
 "name":"mydealz Geld zurück",
@@ -29,12 +29,12 @@
 {
 "name":"DealDoktor Gratis",
 "ok":true,
-"count":9
+"count":10
 },
 {
 "name":"DealDoktor Finanzen",
 "ok":true,
-"count":8
+"count":7
 },
 {
 "name":"DealDoktor Lebensmittel",
@@ -47,7 +47,7 @@
 "count":1
 }
 ],
-"count":784,
+"count":785,
 "deals":[
 {
 "id":"749a323502ba",
@@ -61,9 +61,87 @@
 "value":0.0,
 "start":null,
 "end":null,
-"pub":"2027-01-02T06:08+01:00",
+"pub":"2027-01-02T10:03+01:00",
 "seen":"2027-01-02T02:28+01:00",
 "tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"34d685a1f9c1",
+"title":"Analog Watchface CUE177 Wear OS Play Store",
+"link":"https://www.mydealz.de/deals/analog-watchface-cue177-wear-os-play-store-2905506?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=analog-watchface-cue177-wear-os-play-store-2905506",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"Google Play",
+"desc":"01. 23.59 Uhr bekommt ihr folgendes Ziffernblatt für lau. ;) Taktisches Analog-Hybrid-Zifferblatt im robusten Industrie-Design. Ein klassisches Analog-Design für Wear OS mit tiefgehender Personalisierung …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2027-01-02T08:39+01:00",
+"seen":"2027-01-02T10:03+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"ba35f71c29ff",
+"title":"BE-KIND® PROTEIN MAX Riegel gratis testen – 100% Cashback! 250× täglich | ab 04.01.2027",
+"link":"https://www.dealdoktor.de/user-deals/be-kind-protein-max-250x-taeglich-gratis-testen/",
+"cat":"lebensmittel",
+"src":"DealDoktor Gratis",
+"merchant":null,
+"desc":"Nach dem Jahreswechsel ist wieder genau die richtige Zeit, um neue Protein-Snacks unverbindlich auszuprobieren – und bei dieser Aktion geht das sogar komplett aufs Haus. Ab dem 04.01.2027 startet Mars eine …",
+"badge":"Gratis",
+"value":0.0,
+"start":"2027-01-04",
+"end":null,
+"pub":"2027-01-02T08:30+01:00",
+"seen":"2026-12-23T14:28+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"3e94623c2ec5",
+"title":"In Einer Nacht Wie Dieser / Gratis Ebook / Amazon Kindle / 4.2* >2.300 Bewertungen",
+"link":"https://www.mydealz.de/deals/in-einer-nacht-wie-dieser-gratis-ebook-amazon-kindle-42-2300-bewertungen-2905481?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=in-einer-nacht-wie-dieser-gratis-ebook-amazon-kindle-42-2300-bewertungen-2905481",
+"cat":"gratis",
+"src":"mydealz Freebies",
+"merchant":"Amazon",
+"desc":"Folgt mir gerne für weitere gratis Termine und Hörbücher Bei Amazon bekommt ihr aktuell das EBook In Einer Nacht Wie Dieser Kostenlos Ich liebe die Callaways! Herzerwärmende Romantik, knisternde Spannung und …",
+"badge":"Gratis",
+"value":0.0,
+"start":null,
+"end":null,
+"pub":"2027-01-02T07:26+01:00",
+"seen":"2027-01-02T10:03+01:00",
+"tags":[],
+"hot":null,
+"curated":false,
+"evergreen":false
+},
+{
+"id":"6e2e0ef58c71",
+"title":"Finanzen Invest - 40€ für die Eröffnung, bis zu 300€ bei Depotübertrag + KwK (Werber erhält 40€ + Zalando-Aktie) + Verlosung",
+"link":"https://www.mydealz.de/deals/finanzen-invest-40eur-fur-die-eroffnung-bis-zu-300eur-bei-depotubertrag-kwk-werber-erhalt-40eur-zalando-aktie-verlosung-2905469?utm_source=rss&utm_medium=rss&utm_campaign=group-vertraege-finanzen&utm_content=finanzen-invest-40eur-fur-die-eroffnung-bis-zu-300eur-bei-depotubertrag-kwk-werber-erhalt-40eur-zalando-aktie-verlosung-2905469",
+"cat":"kwk",
+"src":"mydealz Finanzen",
+"merchant":"finanzen.net",
+"desc":":) Finanzen Invest (ehemals finanzen.net zero) hat zum Beginn des Jahres eine Neujahrsaktion gestartet. Für die Eröffnung eines Depots gibt es 40€ . Durch Depotübertrag sind bis zu 300€ Prämie möglich. Für die …",
+"badge":"300 €",
+"value":300.0,
+"start":null,
+"end":null,
+"pub":"2027-01-02T06:31+01:00",
+"seen":"2027-01-02T10:03+01:00",
+"tags":[
+"Freunde werben"
+],
 "hot":null,
 "curated":false,
 "evergreen":false
@@ -2913,7 +2991,7 @@
 },
 {
 "id":"0b6f19282d48",
-"title":"Teil GzG ab 01.01 - Reese´s 1+1 Gratis Aktion",
+"title":"Teil GzG - Reese´s 1+1 Gratis Aktion",
 "link":"https://www.mydealz.de/deals/teil-gzg-ab-0101-reeses-11-gratis-aktion-2903518?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=teil-gzg-ab-0101-reeses-11-gratis-aktion-2903518",
 "cat":"gratis",
 "src":"mydealz Geld zurück",
@@ -5136,44 +5214,6 @@
 "evergreen":false
 },
 {
-"id":"00724b64e628",
-"title":"[Mainz] Museum für Antike Schifffahrt am 07.03. zur Wiedereröffnung gratis statt 8 € | Originale Römerschiffe & neue Ausstellung",
-"link":"https://www.mydealz.de/deals/mainz-museum-fur-antike-schifffahrt-am-0703-zur-wiedereroffnung-gratis-statt-8-eur-originale-romerschiffe-neue-ausstellung-2901936?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=mainz-museum-fur-antike-schifffahrt-am-0703-zur-wiedereroffnung-gratis-statt-8-eur-originale-romerschiffe-neue-ausstellung-2901936",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":null,
-"desc":"In Mainz öffnet am Sonntag, 7. März 2027, das Museum für Antike Schifffahrt nach umfassendem Umbau wieder seine Türen. Zur Wiedereröffnung ist der Eintritt für alle kostenlos, später zahlen Erwachsene regulär …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-26T10:13+01:00",
-"seen":"2026-12-26T14:14+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"89c03dc4540c",
-"title":"[Bremen] Krankenhaus-Museum: Ausstellung „Ankunft – Bilder der ersten Nähe“ am 31.01. gratis statt 4 € | Führung um 15 Uhr",
-"link":"https://www.mydealz.de/deals/bremen-krankenhaus-museum-ausstellung-ankunft-bilder-der-ersten-nahe-am-3101-gratis-statt-4-eur-fuhrung-um-15-uhr-2901934?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=bremen-krankenhaus-museum-ausstellung-ankunft-bilder-der-ersten-nahe-am-3101-gratis-statt-4-eur-fuhrung-um-15-uhr-2901934",
-"cat":"gratis",
-"src":"mydealz Freebies",
-"merchant":null,
-"desc":"Für die Bremer unter euch: Am Sonntag, 31. Januar 2027, könnt ihr euch die Sonderausstellung „Ankunft – Bilder der ersten Nähe“ im Krankenhaus-Museum kostenlos anschauen. Regulär kostet die Ausstellung 4 € …",
-"badge":"Gratis",
-"value":0.0,
-"start":null,
-"end":null,
-"pub":"2026-12-26T10:11+01:00",
-"seen":"2026-12-26T14:14+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
 "id":"c0780861fea5",
 "title":"(Amazon Kindle) Die Hexenwaldbestie | Abgeschlossener Roman ohne Cliffhanger | Viktorianischer Mystery-Krimi (1/7) | eBook | 4,6*>920 Bew.",
 "link":"https://www.mydealz.de/deals/amazon-kindle-die-hexenwaldbestie-abgeschlossener-roman-ohne-cliffhanger-viktorianischer-mystery-krimi-17-ebook-46920-bew-2854873?utm_source=rss&utm_medium=rss&utm_campaign=group-freebies&utm_content=amazon-kindle-die-hexenwaldbestie-abgeschlossener-roman-ohne-cliffhanger-viktorianischer-mystery-krimi-17-ebook-46920-bew-2854873",
@@ -5759,25 +5799,6 @@
 "badge":"100 €",
 "value":100.0,
 "start":null,
-"end":null,
-"pub":"2026-12-23T13:51+01:00",
-"seen":"2026-12-23T14:28+01:00",
-"tags":[],
-"hot":null,
-"curated":false,
-"evergreen":false
-},
-{
-"id":"ba35f71c29ff",
-"title":"BE-KIND® PROTEIN MAX Riegel gratis testen – 100% Cashback! 250× täglich | ab 04.01.2027",
-"link":"https://www.dealdoktor.de/user-deals/be-kind-protein-max-250x-taeglich-gratis-testen/",
-"cat":"lebensmittel",
-"src":"DealDoktor Gratis",
-"merchant":null,
-"desc":"Nach dem Jahreswechsel ist wieder genau die richtige Zeit, um neue Protein-Snacks unverbindlich auszuprobieren – und bei dieser Aktion geht das sogar komplett aufs Haus. Ab dem 04.01.2027 startet Mars eine …",
-"badge":"Gratis",
-"value":0.0,
-"start":"2027-01-04",
 "end":null,
 "pub":"2026-12-23T13:51+01:00",
 "seen":"2026-12-23T14:28+01:00",
@@ -9821,7 +9842,7 @@
 },
 {
 "id":"abd1d7fe45b4",
-"title":"[GzG ab 01.01.] - Dr. Oetker High Fibre Drink gratis testen",
+"title":"GzG - Dr. Oetker High Fibre Drink gratis testen",
 "link":"https://www.mydealz.de/deals/gzg-ab-0101-dr-oetker-high-fibre-drink-gratis-testen-2895394?utm_source=rss&utm_medium=rss&utm_campaign=group-geld-zurueck&utm_content=gzg-ab-0101-dr-oetker-high-fibre-drink-gratis-testen-2895394",
 "cat":"lebensmittel",
 "src":"mydealz Geld zurück",
